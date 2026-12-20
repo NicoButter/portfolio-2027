@@ -2,7 +2,7 @@
 
 ## Organización prevista
 
-La estructura siguiente es una convención para organizar recursos futuros, adaptable a `public/assets/` y a las necesidades de cada incremento; las carpetas vacías no se versionan artificialmente. Durante la infraestructura solo se usarán recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios. No generar ni descargar imágenes ni incorporar fotografías provisionales de terceros; los recursos definitivos corresponden a la fase de producción visual posterior.
+La estructura siguiente es una convención para organizar recursos futuros, adaptable a `public/assets/` y a las necesidades de cada incremento; las carpetas vacías no se versionan artificialmente. Durante la infraestructura se usarán recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios, con la excepción del retrato de Home autorizado para PORTFOLIO-005A. No generar ni descargar imágenes ni incorporar fotografías provisionales de terceros; los recursos definitivos corresponden a la fase de producción visual posterior.
 
 ```text
 assets/
@@ -21,7 +21,13 @@ Agrupar variantes por recurso o proyecto con nombres descriptivos en inglés. Co
 - Mantener retratos, fondos y capas separados; conservar transparencia y alineación coherente de las capas. El Hero requiere un retrato humano sin despiece; Skills utiliza recursos cibernéticos independientes.
 - Utilizar el logo original aprobado sin alterar geometría, proporciones ni tipografía; obtener el archivo fuente antes de preparar variantes o piezas para Proyectos.
 - Optimizar formatos y tamaños según uso, priorizando AVIF/WebP donde corresponda y preservando transparencia cuando sea necesaria. Definir dimensiones y alternativas adecuadas; cargar diferidamente recursos pesados fuera del área inicial.
-- No incrustar texto, botones ni navegación en imágenes de producción. Proporcionar texto alternativo significativo cuando corresponda y tratar como decorativos los recursos que no aporten contenido.
+- No incrustar texto, botones ni navegación en imágenes de producción, salvo la excepción del retrato del Hero expresamente aprobado por el propietario con su nombre y el logo de la gorra ya integrados; el resto del contenido y los controles se mantienen en HTML. Proporcionar texto alternativo significativo cuando corresponda y tratar como decorativos los recursos que no aporten contenido.
 - Evitar secuencias pesadas sin justificación y evaluación de rendimiento. Verificar calidad, peso y comportamiento responsive en el incremento correspondiente.
 
-Pendientes: obtener el monograma original, retratos, contenido y capturas autorizados; decidir formatos, variantes y presupuestos concretos durante su integración.
+Pendientes: obtener el monograma original, retratos adicionales, contenido y capturas autorizados; decidir formatos, variantes y presupuestos concretos durante su integración.
+
+## Retrato aprobado para Home — PORTFOLIO-005A
+
+`public/assets/portraits/hero-nicolas.webp` procede de `hero-section.png`, proporcionado y aprobado por el propietario para el Hero. Es una conversión WebP sin pérdida a 1672 × 941 píxeles; conserva los píxeles de la imagen original, incluidos el nombre y el logo de la gorra. Su uso es el fondo editorial de Home, con prioridad de carga y sin carga diferida. El original permanece fuera del repositorio en la ubicación proporcionada por el propietario.
+
+La composición original es horizontal: al cubrir pantallas verticales se recortan los extremos, por lo que no es posible garantizar que el nombre completo permanezca visible junto al rostro. Evaluar una variante vertical autorizada en una etapa posterior; falta revisión en dispositivos reales o navegador. El monograma original para Developments y los demás recursos siguen pendientes.

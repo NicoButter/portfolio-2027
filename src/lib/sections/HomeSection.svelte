@@ -1,45 +1,47 @@
 <script lang="ts">
   import Container from '../components/Container.svelte';
-  import TextLink from '../components/TextLink.svelte';
   import { content, defaultLocale } from '../data/content';
   import { navigation } from '../data/navigation';
+
   const copy = content[defaultLocale].home;
   const section = navigation[0];
+  const portrait = `${import.meta.env.BASE_URL}assets/portraits/hero-nicolas.webp`;
 </script>
 
-<section
-  id={section.id}
-  class="home section-viewport"
-  aria-labelledby="home-title"
->
+<section id={section.id} class="home" aria-labelledby="home-title">
+  <img
+    class="home__image"
+    src={portrait}
+    width="1672"
+    height="941"
+    alt=""
+    fetchpriority="high"
+    decoding="async"
+  />
+  <div class="home__shade" aria-hidden="true"></div>
   <Container class="home__container">
-    <div class="home__top technical-label">
-      <span>Portfolio 2027</span><span>{copy.role}</span>
-    </div>
-    <div class="home__content">
-      <div class="home__copy">
-        <p class="technical-label accent-text">01 / {section.label}</p>
-        <h1 id="home-title" class="type-monumental home__name">
-          NICOLAS<span class="accent-text">.</span>
-        </h1>
-        <p class="home__tagline type-h2" lang="en">{section.subtitle}.</p>
-        <p class="type-lead muted home__introduction">{copy.introduction}</p>
-        <TextLink href={`#${navigation[1].id}`}>{copy.explore}</TextLink>
-      </div>
-      <div
-        class="portrait-placeholder home__portrait"
-        aria-label={copy.portrait}
-        role="img"
-      >
-        <span class="placeholder-marker" aria-hidden="true">+</span><span
-          class="technical-label"
+    <div class="home__copy">
+      <p class="home__eyebrow technical-label">PORTFOLIO / 2027</p>
+      <h1 id="home-title" class="home__title type-display">
+        <span class="visually-hidden">Nicolas Butterfield — </span><span
+          lang="en"
         >
-          {copy.portrait}
+          {section.subtitle}.
         </span>
-      </div>
+      </h1>
+      <p class="home__description type-lead">{copy.introduction}</p>
+      <p class="home__role technical-label" lang="en">{copy.role}</p>
+      <a class="home__cta" href={`#${navigation[1].id}`}>
+        {copy.explore}<span aria-hidden="true">→</span>
+      </a>
     </div>
-    <div class="home__bottom technical-label">
-      <span>01 / 06</span><span>Portfolio 2027</span>
+    <ul class="home__themes" aria-label={copy.themes.join(', ')}>
+      {#each copy.themes as theme (theme)}
+        <li>{theme}</li>
+      {/each}
+    </ul>
+    <div class="home__scroll technical-label" aria-hidden="true">
+      <span>{copy.scroll}</span><span class="home__scroll-line"></span>
     </div>
   </Container>
 </section>

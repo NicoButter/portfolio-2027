@@ -14,7 +14,8 @@ interface LandingContent {
     role: string;
     introduction: string;
     explore: string;
-    portrait: string;
+    themes: readonly string[];
+    scroll: string;
   };
   about: {
     description: string;
@@ -48,11 +49,12 @@ export const content: Record<Locale, LandingContent> = {
     metaDescription:
       'Portfolio personal de Nicolas, dedicado al desarrollo de software, proyectos e ideas.',
     home: {
-      role: 'Desarrollo de software',
+      role: 'SOFTWARE · ENGINEERING · INNOVATION',
       introduction:
-        'Ideas, tecnología y experiencias que van más allá de la interfaz.',
-      explore: 'Conocer más',
-      portrait: 'Espacio reservado para el retrato editorial',
+        'Desarrollo software. Diseño soluciones. Transformo ideas en tecnología.',
+      explore: 'Explorar mi universo',
+      themes: ['IDEAS', 'CÓDIGO', 'PRODUCTOS', 'SOLUCIONES'],
+      scroll: 'Desplazarse',
     },
     about: {
       description:
@@ -113,11 +115,12 @@ export const content: Record<Locale, LandingContent> = {
     metaDescription:
       'Nicolas’s personal portfolio, dedicated to software development, projects and ideas.',
     home: {
-      role: 'Software development',
+      role: 'SOFTWARE · ENGINEERING · INNOVATION',
       introduction:
-        'Ideas, technology and experiences that go beyond the interface.',
-      explore: 'Discover more',
-      portrait: 'Space reserved for the editorial portrait',
+        'I develop software. I design solutions. I turn ideas into technology.',
+      explore: 'Explore my universe',
+      themes: ['IDEAS', 'CODE', 'PRODUCTS', 'SOLUTIONS'],
+      scroll: 'Scroll',
     },
     about: {
       description: 'The person behind the ideas, code and decisions.',

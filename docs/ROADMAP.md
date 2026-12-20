@@ -60,6 +60,14 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** animaciones reversibles, limpieza del ciclo de vida y alternativa de movimiento reducido; contenido accesible sin efectos.
 - **Validación:** scroll en ambos sentidos, desmontaje, movimiento reducido y teclado.
 
+### PORTFOLIO-005A — Hero cinematográfico
+
+- **Estado:** implementado; revisión visual y responsive pendiente por indisponibilidad del navegador.
+- **Objetivo y alcance:** integrar en Home el retrato suministrado y aprobado por el propietario, la composición editorial y sus textos bilingües, sin animaciones complejas ni cambios en otras secciones.
+- **Dependencias:** estructura y navegación existentes; imagen proporcionada por el propietario. Este incremento autorizado adelanta el Hero sin iniciar PORTFOLIO-005 ni sustituir las validaciones pendientes de PORTFOLIO-007.
+- **Aceptación:** imagen humana sin deformar, textos y CTA en HTML, identidad accesible y carga prioritaria; revisión visual de recortes, legibilidad y navegación pendiente.
+- **Validación:** tipos, lint, build, `git diff --check` y comparación sin pérdida del recurso; los tamaños de pantalla y la consola requieren navegador.
+
 ### PORTFOLIO-006 — Componentes de contenido y proyectos
 
 - **Estado:** pendiente.
@@ -73,7 +81,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 ### PORTFOLIO-007 — Retrato y hero cinematográfico
 
 - **Estado:** pendiente.
-- **Objetivo y alcance:** producir e integrar un retrato humano autorizado y el Hero cinematográfico centrado en Nicolas.
+- **Objetivo y alcance:** completar la revisión e integración visual del Hero cinematográfico centrado en Nicolas, cuyo recurso y composición se adelantaron en PORTFOLIO-005A.
 - **Dependencias:** fase I completada y recursos o autorizaciones necesarios.
 - **Aceptación:** retrato humano sin despiece, identidad personal prioritaria, textos independientes y alternativa accesible.
 - **Validación:** revisión de identidad y derechos, responsive, carga y movimiento reducido.
