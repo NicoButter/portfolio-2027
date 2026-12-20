@@ -39,3 +39,5 @@ La composición original es horizontal: al cubrir pantallas verticales se recort
 ## Retrato maestro de Skills — PORTFOLIO-005B
 
 `public/assets/portraits/skills-portrait.webp` es la conversión WebP sin pérdida de 768 × 1024 píxeles de la imagen proporcionada y aprobada por el propietario para Skills — Inside My Mind. Es el retrato maestro aprobado para la futura deconstrucción geométrica; se conserva intacta su geometría facial y el original permanece fuera del repositorio. La imagen se carga de forma diferida, con texto alternativo localizado y proporción reservada 3:4. La estructura de Skills permite superponer futuras capas alineadas sin recortar la imagen; no incluye segmentación ni animación en PORTFOLIO-005B.
+
+PORTFOLIO-005C usa la misma URL del WebP como fuente del retrato ensamblado y de las siete capas decorativas. Cada capa ocupa el mismo marco y se recorta en CSS. Los polígonos cubren también el fondo, el cuello y la ropa. El archivo conserva sus 835.094 bytes y se copia una sola vez al build.

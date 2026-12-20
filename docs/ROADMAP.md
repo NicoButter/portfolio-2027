@@ -76,6 +76,23 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** WebP sin pérdida de 768 × 1024 px; retrato fluido con proporción original, carga diferida y texto alternativo localizado; dos columnas en escritorio y disposición vertical en móvil; retrato documentado como maestro aprobado para la futura deconstrucción geométrica.
 - **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check` completados correctamente; la comparación de píxeles entre PNG y WebP sin pérdida dio 0 diferencias. En navegador se revisaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080: se mantuvieron la proporción 3:4 y las composiciones responsive previstas, sin desbordamiento horizontal ni errores de consola.
 
+### PORTFOLIO-005C — Deconstrucción geométrica de Skills
+
+- **Estado:** implementado, pendiente de revisión del propietario.
+- **Alcance:** siete fragmentos CSS con vértices compartidos sobre el retrato maestro de PORTFOLIO-005B. El estado ensamblado conserva el WebP completo como única imagen visible. La separación y el restablecimiento se prueban con un control exclusivo de desarrollo.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. La geometría cubre el 100 % del marco y cada borde interior coincide con el de su vecino. En Chromium se probaron los estados 0, 25, 50, 75 y 100 a 320, 390, 768, 1024, 1440 y 1920 px de ancho útil sin desbordamiento. Al restablecer, las capturas coincidieron píxel a píxel con el estado inicial. Se verificaron el teclado, una única descripción accesible del retrato y la ausencia del control en producción.
+- **Limitaciones observadas:** Chromium registró el 404 preexistente de `favicon.ico` en ambos modos. Con una barra de desplazamiento clásica y un ancho exterior de 320 px, la regla global preexistente de ancho mínimo genera desbordamiento porque quedan 305 px útiles.
+- **Peso medido:** 3.905.119 bytes en archivos de producción. Los retratos suman 3.821.922 bytes y el WebP de Skills aporta 835.094 bytes, responsable del aumento de imagen de PORTFOLIO-005B. Respecto del build disponible al inicio de PORTFOLIO-005C, JavaScript y CSS suman 2.545 bytes adicionales.
+
+### PORTFOLIO-005D/E — Inside My Mind: Cinematic Skill Reveal
+
+- **Estado:** implementado, pendiente de revisión visual del propietario.
+- **Secuencia:** una timeline de GSAP con ScrollTrigger y `scrub` mantiene el retrato completo hasta el 10 %, inicia la separación entre el 10 % y el 25 % y revela las categorías por pares entre el 25 % y el 45 %, el 45 % y el 65 %, y el 65 % y el 85 %. Del 85 % al 100 % se mantiene la composición completa antes de continuar hacia Developments. Al invertir el desplazamiento, la secuencia vuelve al retrato intacto.
+- **Adaptación y accesibilidad:** el escenario se fija debajo de la navegación a partir de 700 × 520 px, con recorridos ajustados para escritorio y tablet. En tamaños menores, la revelación pasa al flujo vertical sin fijación. Las etiquetas permanecen en una única lista semántica; con movimiento reducido, se muestran junto al retrato estático. El contexto de GSAP revierte la timeline, el trigger y sus estilos al desmontar o cambiar las condiciones de pantalla.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. En Chromium se revisaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. Se comprobó la secuencia en ambas direcciones, la entrada directa por `#skills`, la navegación hacia Developments, la continuidad en los límites de fijación, el redimensionamiento, el movimiento reducido y el árbol de accesibilidad. La eliminación del ancho mínimo global resolvió los 15 px de desbordamiento con barra clásica a 320 px exteriores.
+- **Peso medido:** 4.023.425 bytes en archivos de producción. JavaScript ocupa 181.131 bytes (70,65 kB gzip), un aumento de 116.387 bytes sobre PORTFOLIO-005C. Los mapas de fuentes de una compilación de medición atribuyen aproximadamente 114 kB minificados a GSAP y ScrollTrigger, incluidas sus dependencias internas. El retrato maestro conserva sus 835.094 bytes.
+- **Pendiente para un incremento posterior:** incorporar el favicon. El 404 preexistente fue el único error observado en la consola de Chromium.
+
 ### PORTFOLIO-006 — Componentes de contenido y proyectos
 
 - **Estado:** pendiente.

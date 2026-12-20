@@ -1,6 +1,14 @@
 export type Locale = 'es-AR' | 'en';
 export const defaultLocale: Locale = 'es-AR';
 
+export type SkillArea =
+  | 'architecture'
+  | 'frontend'
+  | 'backend'
+  | 'infrastructure'
+  | 'databases'
+  | 'design';
+
 interface LandingContent {
   metaDescription: string;
   navigation: {
@@ -23,7 +31,11 @@ interface LandingContent {
     conclusion: string;
     portrait: string;
   };
-  skills: { description: string; portrait: string; areas: readonly string[] };
+  skills: {
+    description: string;
+    portrait: string;
+    areas: Record<SkillArea, string>;
+  };
   developments: {
     description: string;
     brand: string;
@@ -73,14 +85,14 @@ export const content: Record<Locale, LandingContent> = {
         'Un espacio para explorar conocimientos, herramientas y capacidades.',
       portrait:
         'Retrato cibernético de Nicolas con expresiones matemáticas luminosas.',
-      areas: [
-        'Frontend',
-        'Backend',
-        'Arquitectura de software',
-        'Linux e infraestructura',
-        'Bases de datos',
-        'Diseño e inteligencia artificial',
-      ],
+      areas: {
+        architecture: 'Arquitectura de software',
+        frontend: 'Frontend',
+        backend: 'Backend',
+        infrastructure: 'Linux e infraestructura',
+        databases: 'Bases de datos',
+        design: 'Diseño e inteligencia artificial',
+      },
     },
     developments: {
       description: 'Ideas que toman forma a través del desarrollo de software.',
@@ -143,14 +155,14 @@ export const content: Record<Locale, LandingContent> = {
       description: 'A space to explore knowledge, tools and capabilities.',
       portrait:
         'Cybernetic portrait of Nicolas with glowing mathematical expressions.',
-      areas: [
-        'Frontend',
-        'Backend',
-        'Software architecture',
-        'Linux and infrastructure',
-        'Databases',
-        'Design and artificial intelligence',
-      ],
+      areas: {
+        architecture: 'Software architecture',
+        frontend: 'Frontend',
+        backend: 'Backend',
+        infrastructure: 'Linux and infrastructure',
+        databases: 'Databases',
+        design: 'Design and artificial intelligence',
+      },
     },
     developments: {
       description: 'Ideas taking shape through software development.',
