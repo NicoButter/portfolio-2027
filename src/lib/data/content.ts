@@ -48,6 +48,7 @@ interface LandingContent {
   developments: {
     description: string;
     catalog: string;
+    openPresentation: string;
     pending: string;
     category: string;
     status: string;
@@ -116,6 +117,7 @@ export const content: Record<Locale, LandingContent> = {
     developments: {
       description: 'Diferentes desafíos. Una misma visión.',
       catalog: 'Proyectos de Vetrabyte',
+      openPresentation: 'Ver tarjeta a tamaño completo',
       pending: 'Detalles del proyecto pendientes de confirmación.',
       category: 'Categoría',
       status: 'Estado del proyecto',
@@ -196,6 +198,7 @@ export const content: Record<Locale, LandingContent> = {
     developments: {
       description: 'Different challenges. One vision.',
       catalog: 'Vetrabyte projects',
+      openPresentation: 'View full-size card',
       pending: 'Project details awaiting confirmation.',
       category: 'Category',
       status: 'Project status',

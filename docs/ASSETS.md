@@ -74,3 +74,9 @@ Cada archivo local `<nombre>.svg` corresponde a `icons/<nombre>/<nombre>-origina
 | ViajeSeguro | `viajeseguro/` | Logo original y capturas |
 
 Los directorios vacíos quedan documentados para incorporar los recursos confirmados. Por ahora el selector y el panel muestran el nombre comercial de cada producto.
+
+### Tarjetas de presentación de proyectos
+
+Las diez tarjetas proporcionadas por el propietario se convirtieron a WebP con calidad 92, sin recorte ni cambio de dimensiones (1672 × 941 px). Cada una se sirve bajo `public/assets/projects/<proyecto>/presentation.webp` y se carga al seleccionar ese proyecto. Los archivos suman 2.663.802 bytes.
+
+Hay tarjetas para BeaconChat, Caelis, Kinetra, Kinetra Resonance, MisGastos, PetLink, Redux, Rúnica, Sonar y ViajeSeguro.

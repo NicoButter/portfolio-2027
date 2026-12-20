@@ -28,7 +28,9 @@
         <h3 id="development-project-title" class="type-display">
           {project.name}
         </h3>
-        <p class="type-body muted">{details?.description ?? copy.pending}</p>
+        {#if details?.description || !project.presentation}
+          <p class="type-body muted">{details?.description ?? copy.pending}</p>
+        {/if}
         {#if details?.category || details?.status || project.technologies?.length}
           <dl>
             {#if details?.category}<div>
@@ -53,6 +55,29 @@
           </ul>
         {/if}
       </div>
+      {#if project.presentation}
+        <figure class="project-card">
+          <img
+            src={base + project.presentation.path}
+            alt={project.presentation.alt}
+            lang="es-AR"
+            width={project.presentation.width}
+            height={project.presentation.height}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            <a
+              class="text-link"
+              href={base + project.presentation.path}
+              target="_blank"
+              rel="noopener"
+            >
+              {copy.openPresentation}
+            </a>
+          </figcaption>
+        </figure>
+      {/if}
       {#if details?.screenshots?.length}
         <ul class="screenshots">
           {#each details.screenshots as shot (shot.path)}
@@ -95,6 +120,15 @@
 
   .presentation p {
     margin-top: 0.75rem;
+  }
+
+  .project-card {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .project-card img {
+    width: 100%;
   }
 
   .logo {
