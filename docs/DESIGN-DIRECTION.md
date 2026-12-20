@@ -28,3 +28,15 @@ La paleta implementada y sus roles de contraste se detallan en [DESIGN-SYSTEM.md
 La fase de infraestructura utiliza únicamente recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios; no se generan ni descargan imágenes ni se emplean fotografías provisionales de terceros. Los recursos definitivos se producirán en la fase visual posterior, con la excepción del retrato de Home autorizado para PORTFOLIO-005A.
 
 El logo original debe conservar geometría, proporciones y tipografía; no reconstruirlo ni reinterpretarlo. El monograma original y los retratos adicionales aún deben proporcionarse o aprobarse. Los textos, botones y navegación serán elementos HTML, no parte de imágenes de producción. El movimiento debe ser reversible y contar con una presentación estática accesible.
+
+### Entorno digital de Skills — PORTFOLIO-005E.1
+
+El escenario combina una luz ambiental azul y cian, una retícula técnica con circuitos y nodos, anotaciones de Python, JavaScript, SQL y Linux, y un núcleo de anillos detrás del rostro. La timeline de Skills aumenta la luz, descubre la geometría y revela los logos en secuencia con sus respectivas categorías. Los fragmentos reutilizan los recortes aprobados y ganan perspectiva, profundidad y una luz de borde discreta. El ensamblaje conserva el WebP completo y mantiene el núcleo oculto.
+
+En tablet se omiten las anotaciones y se modera la profundidad. En móvil, las categorías y sus tecnologías se leen en flujo vertical, acompañadas por un fondo simplificado. Con movimiento reducido, el retrato permanece ensamblado y las categorías y los logos se muestran juntos desde el inicio.
+
+### The Human Exception — PORTFOLIO-005E.2
+
+El retrato ensamblado de Nicolas abre la escena. Tras la separación y la revelación de las categorías, las siete piezas toman direcciones distintas y se desvanecen antes del 70 %. El núcleo cede el centro al retrato de Leticia, situado detrás de las piezas. Las categorías y las tecnologías conservan su posición lateral en pantallas amplias y pasan al flujo vertical en móvil.
+
+El cierre presenta «The Human Exception» como un gesto personal. Los indicadores humorísticos pertenecen únicamente a ese cierre. La misma timeline controla la salida, el retrato y el texto, y permite reconstruir la imagen original al invertir el scroll. Con movimiento reducido, ambos retratos, las categorías y el cierre aparecen en una composición estática.

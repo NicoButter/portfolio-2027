@@ -93,6 +93,20 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Peso medido:** 4.023.425 bytes en archivos de producción. JavaScript ocupa 181.131 bytes (70,65 kB gzip), un aumento de 116.387 bytes sobre PORTFOLIO-005C. Los mapas de fuentes de una compilación de medición atribuyen aproximadamente 114 kB minificados a GSAP y ScrollTrigger, incluidas sus dependencias internas. El retrato maestro conserva sus 835.094 bytes.
 - **Pendiente para un incremento posterior:** incorporar el favicon. El 404 preexistente fue el único error observado en la consola de Chromium.
 
+### PORTFOLIO-005E.1 — Digital Mind Environment
+
+- **Estado:** implementado, pendiente de revisión visual del propietario.
+- **Alcance:** entorno CSS/SVG en cuatro capas, profundidad moderada de los siete fragmentos y 16 logos locales de Devicon sincronizados con las categorías en la timeline de Skills. El retrato maestro conserva sus bytes. La alternativa con movimiento reducido mantiene visibles las categorías y los logos.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. En Chromium se revisaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080, con avance y retroceso, navegación por anclas, cambio de tamaño y movimiento reducido. Se capturaron los estados 0 %, 25 %, 50 %, 75 % y 100 % a 1440 × 900. El 404 del favicon ya estaba registrado.
+- **Peso medido:** 4.255.602 bytes en el build estático. Respecto de 005D/E, se agregaron 223.338 bytes de SVG, 1.072 bytes de licencia, 3.616 bytes de JavaScript y 4.151 bytes de CSS. La procedencia de los logos está documentada en [ASSETS.md](ASSETS.md).
+
+### PORTFOLIO-005E.2 — The Human Exception
+
+- **Estado:** implementado, pendiente de revisión visual del propietario.
+- **Alcance:** salida reversible de los siete fragmentos, revelación del retrato de Leticia detrás de las capas de Nicolas y cierre bilingüe The Human Exception. Se conservan las seis categorías, los logos y el entorno digital.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. En Chromium se probaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. Se verificaron la salida de las piezas, la revelación, la reversión, la navegación por anclas, la adaptación al visor y el movimiento reducido. Se capturaron los estados 0 %, 25 %, 50 %, 75 % y 100 % a 1440 × 900. El único error de consola observado fue el 404 preexistente del favicon.
+- **Peso medido:** 4.751.247 bytes en archivos de producción. El WebP de Leticia aporta 492.958 bytes. Respecto de 005E.1, JavaScript y CSS crecen 1.750 y 937 bytes, respectivamente.
+
 ### PORTFOLIO-006 — Componentes de contenido y proyectos
 
 - **Estado:** pendiente.

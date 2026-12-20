@@ -41,3 +41,20 @@ La composición original es horizontal: al cubrir pantallas verticales se recort
 `public/assets/portraits/skills-portrait.webp` es la conversión WebP sin pérdida de 768 × 1024 píxeles de la imagen proporcionada y aprobada por el propietario para Skills — Inside My Mind. Es el retrato maestro aprobado para la futura deconstrucción geométrica; se conserva intacta su geometría facial y el original permanece fuera del repositorio. La imagen se carga de forma diferida, con texto alternativo localizado y proporción reservada 3:4. La estructura de Skills permite superponer futuras capas alineadas sin recortar la imagen; no incluye segmentación ni animación en PORTFOLIO-005B.
 
 PORTFOLIO-005C usa la misma URL del WebP como fuente del retrato ensamblado y de las siete capas decorativas. Cada capa ocupa el mismo marco y se recorta en CSS. Los polígonos cubren también el fondo, el cuello y la ropa. El archivo conserva sus 835.094 bytes y se copia una sola vez al build.
+
+## Logos de tecnologías — PORTFOLIO-005E.1
+
+Los 16 SVG de `public/assets/technologies/` son copias locales de [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0/icons). La carpeta incluye la [licencia MIT de la colección](../public/assets/technologies/LICENSE-devicon.txt). Los logos identifican las tecnologías de sus respectivos titulares. El sitio no solicita recursos a Devicon durante la ejecución.
+
+| Categoría | Archivos locales y directorios de origen en Devicon |
+| --- | --- |
+| Frontend | `angular`, `svelte`, `javascript`, `typescript`, `html5`, `css3`, `tailwindcss` |
+| Backend | `python`, `java`, `django` |
+| Bases de datos | `postgresql` |
+| Linux e infraestructura | `linux`, `fedora`, `opensuse`, `nginx`, `git` |
+
+Cada archivo local `<nombre>.svg` corresponde a `icons/<nombre>/<nombre>-original.svg` en la versión indicada, salvo Django, que usa `django-plain.svg`. Los SVG suman 223.338 bytes sin comprimir. Linux aporta 193.922 bytes en su variante original a color.
+
+## Retrato de Leticia — PORTFOLIO-005E.2
+
+`public/assets/portraits/leticia-cyberpunk.webp` deriva exclusivamente del PNG «Leticia_ Guerrera Cyberpunk de Neón» proporcionado por el usuario. Se codificó en WebP con calidad 90 y se retiraron los metadatos. Conserva las dimensiones de 941 × 1672 px y el encuadre, sin retoque facial ni recorte. Pesa 492.958 bytes frente a los 3.004.827 bytes del PNG. La presentación usa ajuste `contain` y un fundido CSS en el borde inferior.

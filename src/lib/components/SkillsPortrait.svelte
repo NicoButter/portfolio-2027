@@ -22,17 +22,18 @@
   />
   <div class="fragments" data-portrait-fragments aria-hidden="true">
     {#each fragments as fragment (fragment.id)}
-      <img
-        class="layer"
-        data-fragment={fragment.id}
-        {src}
-        alt=""
-        width="768"
-        height="1024"
-        loading="lazy"
-        decoding="async"
-        style:clip-path={fragment.clipPath}
-      />
+      <div class="fragment" data-fragment={fragment.id}>
+        <img
+          class="layer"
+          {src}
+          alt=""
+          width="768"
+          height="1024"
+          loading="lazy"
+          decoding="async"
+          style:clip-path={fragment.clipPath}
+        />
+      </div>
     {/each}
   </div>
 </div>
@@ -57,7 +58,15 @@
     object-fit: contain;
   }
 
+  .fragment {
+    position: absolute;
+    inset: 0;
+    filter: drop-shadow(0 2px 4px rgb(0 0 0 / 75%))
+      drop-shadow(0 0 2px rgb(52 221 255 / var(--fragment-light, 0)));
+  }
+
   .fragments {
+    perspective: 850px;
     opacity: 0;
     pointer-events: none;
   }

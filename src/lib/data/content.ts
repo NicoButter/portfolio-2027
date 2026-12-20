@@ -35,6 +35,15 @@ interface LandingContent {
     description: string;
     portrait: string;
     areas: Record<SkillArea, string>;
+    humanException: {
+      title: string;
+      name: string;
+      portrait: string;
+      mastery: string;
+      love: string;
+      description: string;
+      note: string;
+    };
   };
   developments: {
     description: string;
@@ -85,6 +94,16 @@ export const content: Record<Locale, LandingContent> = {
         'Un espacio para explorar conocimientos, herramientas y capacidades.',
       portrait:
         'Retrato cibernético de Nicolas con expresiones matemáticas luminosas.',
+      humanException: {
+        title: 'THE HUMAN EXCEPTION',
+        name: 'Leticia',
+        portrait: 'Retrato de Leticia con armadura azul y luces cálidas.',
+        mastery: 'Mastery Level',
+        love: 'Love Level',
+        description:
+          'No todo puede comprenderse. Algunas cosas simplemente se aman.',
+        note: 'Indicadores en tono de humor.',
+      },
       areas: {
         architecture: 'Arquitectura de software',
         frontend: 'Frontend',
@@ -155,6 +174,16 @@ export const content: Record<Locale, LandingContent> = {
       description: 'A space to explore knowledge, tools and capabilities.',
       portrait:
         'Cybernetic portrait of Nicolas with glowing mathematical expressions.',
+      humanException: {
+        title: 'THE HUMAN EXCEPTION',
+        name: 'Leticia',
+        portrait: 'Portrait of Leticia in blue armor with warm lighting.',
+        mastery: 'Mastery Level',
+        love: 'Love Level',
+        description:
+          'Not everything can be understood. Some things are simply loved.',
+        note: 'Playful indicators.',
+      },
       areas: {
         architecture: 'Software architecture',
         frontend: 'Frontend',
