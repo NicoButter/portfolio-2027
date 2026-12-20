@@ -23,3 +23,7 @@ El Hero muestra un retrato humano; el despiece cibernético queda para Skills. E
 ## D-006 — Fundación documental
 
 PORTFOLIO-000 se limita a documentación: no se instalan dependencias, inicializa Svelte, implementan componentes o animaciones ni generan imágenes. No se realizan commits ni push automáticamente.
+
+## D-007 — Base de frontend
+
+PORTFOLIO-001 inicializa directamente en la raíz con npm, Vite y la integración oficial de Tailwind para Vite. La pantalla provisional es la única interfaz; no inicializa GSAP ni ScrollTrigger al cargar. Se usa `@lucide/svelte`, paquete oficial vigente, porque `lucide-svelte` está obsoleto. ESLint y Prettier comprueban el código y la configuración del frontend. Las carpetas futuras vacías no se versionan artificialmente.

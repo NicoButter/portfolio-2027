@@ -4,7 +4,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ## PORTFOLIO-000 — Fundación y documentación
 
-- **Estado:** completado a nivel documental; pendiente de revisión del solicitante.
+- **Estado:** completado y aprobado.
 - **Objetivo:** establecer límites, dirección y forma de trabajo.
 - **Alcance:** documentación del proyecto, arquitectura, decisiones, recursos, calidad e instrucciones para agentes.
 - **Aceptación:** documentos solicitados coherentes, stack y dirección registrados, roadmap y restricciones definidos, sin implementación funcional.
@@ -12,7 +12,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ## PORTFOLIO-001 — Inicialización del frontend
 
-- **Estado:** pendiente de autorización.
+- **Estado:** implementación y comprobaciones automatizadas completadas; validación visual en navegador pendiente por indisponibilidad del navegador.
 - **Objetivo:** disponer de una base estática ejecutable y mantenible.
 - **Alcance:** inicializar el stack aprobado con versiones estables compatibles y TypeScript estricto, estructura mínima y comandos documentados.
 - **Aceptación:** frontend arranca y compila, configuración coherente y sin funciones de incrementos posteriores.

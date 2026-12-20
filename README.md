@@ -2,7 +2,7 @@
 
 Landing personal y profesional de Nicolas para presentar su trabajo, habilidades, marca Vetrabyte y futuras iniciativas tecnológicas mediante una experiencia editorial cinematográfica.
 
-El proyecto se encuentra en **PORTFOLIO-000: fundación y documentación**. Todavía no existe una aplicación ejecutable ni hay dependencias instaladas. La inicialización del frontend corresponde a PORTFOLIO-001, sujeto a autorización.
+PORTFOLIO-000 está aprobado. PORTFOLIO-001 proporciona una pantalla provisional para verificar la infraestructura; la revisión visual en navegador permanece pendiente.
 
 ## Documentación
 
@@ -15,3 +15,19 @@ El proyecto se encuentra en **PORTFOLIO-000: fundación y documentación**. Toda
 - [Calidad y validación](docs/QUALITY.md)
 
 El stack previsto es Svelte 5, Vite, TypeScript estricto, Tailwind CSS 4, GSAP y ScrollTrigger, con despliegue estático futuro en Nginx. Los objetivos de rendimiento y accesibilidad son metas, no resultados medidos.
+
+## Desarrollo
+
+Entorno utilizado: Node.js 22.23.0 y npm 10.9.8. Vite instalado requiere Node.js `^20.19.0` o `>=22.12.0`; su plugin de Svelte requiere `^20.19`, `^22.12` o `>=24`.
+
+```bash
+npm install
+npm run dev
+npm run check
+npm run lint
+npm run build
+```
+
+El servidor de desarrollo muestra su dirección local en la terminal. El build estático se genera en `dist/`; `check` valida Svelte y TypeScript, y `lint` ejecuta ESLint y Prettier sobre la configuración y el código del frontend.
+
+Versiones instaladas: Svelte 5.63.0, Vite 8.4.4, TypeScript 6.0.3, Tailwind CSS y su integración Vite 4.3.5, plugin Svelte para Vite 7.3.3, GSAP 3.15.1 y @lucide/svelte 1.94.0. Herramientas: svelte-check 4.8.1, ESLint 10.17.0, @eslint/js 10.0.1, eslint-plugin-svelte 3.24.1, typescript-eslint 8.76.0, globals 17.15.0, Prettier 3.10.3 y prettier-plugin-svelte 4.2.0. Las versiones exactas de dependencias transitivas quedan registradas en `package-lock.json`.
