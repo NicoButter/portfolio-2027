@@ -286,8 +286,17 @@ body {
   align-items: center;
 }
 .about-portrait {
-  min-height: clamp(18rem, 42vw, 34rem);
+  align-self: start;
   background: var(--color-background);
+}
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about-conclusion {
+  color: var(--color-text);
+  font-weight: 600;
 }
 .about-copy {
   display: grid;

@@ -17,24 +17,24 @@
       id="about-title"
       identifier={`02 / ${section.label}`}
       title={section.subtitle}
-      description={copy.description}
     />
     <div class="about-layout section-content">
-      <div
-        class="portrait-placeholder about-portrait"
-        role="img"
-        aria-label={copy.portrait}
-      >
-        <span class="placeholder-marker" aria-hidden="true">+</span><span
-          class="technical-label"
-        >
-          {copy.portrait}
-        </span>
+      <div class="about-portrait">
+        <img
+          src={`${import.meta.env.BASE_URL}assets/portraits/about-nicolas.webp`}
+          alt={copy.portrait}
+          width="1122"
+          height="1402"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
       <div class="about-copy">
         <p class="type-h3">{copy.introduction}</p>
-        <p class="type-body muted">{copy.journey}</p>
-        <p class="type-body muted">{copy.philosophy}</p>
+        {#each copy.paragraphs as paragraph (paragraph)}
+          <p class="type-body muted">{paragraph}</p>
+        {/each}
+        <p class="type-lead about-conclusion">{copy.conclusion}</p>
       </div>
     </div>
   </Container>

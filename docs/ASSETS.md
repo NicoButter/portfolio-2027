@@ -31,3 +31,7 @@ Pendientes: obtener el monograma original, retratos adicionales, contenido y cap
 `public/assets/portraits/hero-nicolas.webp` procede de `hero-section.png`, proporcionado y aprobado por el propietario para el Hero. Es una conversión WebP sin pérdida a 1672 × 941 píxeles; conserva los píxeles de la imagen original, incluidos el nombre y el logo de la gorra. Su uso es el fondo editorial de Home, con prioridad de carga y sin carga diferida. El original permanece fuera del repositorio en la ubicación proporcionada por el propietario.
 
 La composición original es horizontal: al cubrir pantallas verticales se recortan los extremos, por lo que no es posible garantizar que el nombre completo permanezca visible junto al rostro. Evaluar una variante vertical autorizada en una etapa posterior; falta revisión en dispositivos reales o navegador. El monograma original para Developments y los demás recursos siguen pendientes.
+
+## Retrato de About Me
+
+`public/assets/portraits/about-nicolas.webp` es una conversión WebP sin pérdida de 1122 × 1402 píxeles del retrato proporcionado por el propietario para About Me. Se carga diferidamente, conserva el encuadre original y cuenta con texto alternativo en los idiomas preparados.

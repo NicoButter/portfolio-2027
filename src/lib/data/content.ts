@@ -18,10 +18,9 @@ interface LandingContent {
     scroll: string;
   };
   about: {
-    description: string;
     introduction: string;
-    journey: string;
-    philosophy: string;
+    paragraphs: readonly string[];
+    conclusion: string;
     portrait: string;
   };
   skills: { description: string; visual: string; areas: readonly string[] };
@@ -57,13 +56,17 @@ export const content: Record<Locale, LandingContent> = {
       scroll: 'Desplazarse',
     },
     about: {
-      description:
-        'La persona detrás de las ideas, el código y las decisiones.',
-      introduction: 'Presentación personal pendiente de contenido definitivo.',
-      journey:
-        'Trayectoria y relación con la informática: contenido por confirmar.',
-      philosophy: 'Filosofía de desarrollo: contenido por confirmar.',
-      portrait: 'Espacio reservado para un retrato',
+      introduction:
+        'La tecnología nunca fue solamente una herramienta. Fue mi manera de explorar el mundo.',
+      paragraphs: [
+        'Mi historia con la informática comenzó mucho antes de escribir mi primera línea de código. Entre computadoras de los años 80, sistemas operativos, terminales y una curiosidad difícil de apagar, descubrí un universo de posibilidades.',
+        'Con el tiempo, aquella curiosidad se convirtió en una forma de pensar, aprender y construir.',
+        'Hoy desarrollo software, diseño soluciones, exploro nuevas tecnologías y transformo ideas en productos a través de Vetrabyte, mi marca de desarrollo de software.',
+        'Creo en el conocimiento compartido, el software libre, la experimentación y el aprendizaje continuo.',
+        'No me interesa únicamente cómo funciona la tecnología, sino también qué podemos llegar a construir con ella.',
+      ],
+      conclusion: 'La curiosidad fue el comienzo. La innovación es el camino.',
+      portrait: 'Retrato de Nicolas con una gorra de Vetrabyte',
     },
     skills: {
       description:
@@ -123,12 +126,17 @@ export const content: Record<Locale, LandingContent> = {
       scroll: 'Scroll',
     },
     about: {
-      description: 'The person behind the ideas, code and decisions.',
-      introduction: 'Personal introduction awaiting final content.',
-      journey:
-        'Background and relationship with computing: content to be confirmed.',
-      philosophy: 'Development philosophy: content to be confirmed.',
-      portrait: 'Space reserved for a portrait',
+      introduction:
+        'Technology was never just a tool. It was my way of exploring the world.',
+      paragraphs: [
+        'My story with computing began long before I wrote my first line of code. Among computers from the 1980s, operating systems, terminals and an insatiable curiosity, I discovered a universe of possibilities.',
+        'Over time, that curiosity became a way of thinking, learning and building.',
+        'Today I develop software, design solutions, explore new technologies and turn ideas into products through Vetrabyte, my software development brand.',
+        'I believe in shared knowledge, open-source software, experimentation and continuous learning.',
+        'I am interested not only in how technology works, but also in what we can build with it.',
+      ],
+      conclusion: 'Curiosity was the beginning. Innovation is the way forward.',
+      portrait: 'Portrait of Nicolas wearing a Vetrabyte cap',
     },
     skills: {
       description: 'A space to explore knowledge, tools and capabilities.',
