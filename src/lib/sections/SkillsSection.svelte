@@ -16,12 +16,16 @@
       description={copy.description}
     />
     <div class="skills-layout section-content">
-      <div class="cyber-placeholder" role="img" aria-label={copy.visual}>
-        <span class="cyber-placeholder__circle" aria-hidden="true"></span><span
-          class="technical-label"
-        >
-          {copy.visual}
-        </span>
+      <div class="skills-portrait">
+        <img
+          class="skills-portrait__layer"
+          src={`${import.meta.env.BASE_URL}assets/portraits/skills-portrait.webp`}
+          alt={copy.portrait}
+          width="768"
+          height="1024"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
       <ul class="editorial-list">
         {#each copy.areas as area, i (area)}<li>

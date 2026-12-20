@@ -68,6 +68,14 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** imagen humana sin deformar, textos y CTA en HTML, identidad accesible y carga prioritaria; revisión visual de recortes, legibilidad y navegación pendiente.
 - **Validación:** tipos, lint, build, `git diff --check` y comparación sin pérdida del recurso; los tamaños de pantalla y la consola requieren navegador.
 
+### PORTFOLIO-005B — Integración del retrato de Skills
+
+- **Estado:** implementado y validado.
+- **Objetivo y alcance:** convertir e integrar el retrato maestro proporcionado y aprobado para Skills — Inside My Mind, reservando una estructura preparada para futuras capas alineadas, sin segmentación ni animación.
+- **Dependencias:** sección Skills existente e imagen aprobada por el propietario.
+- **Aceptación:** WebP sin pérdida de 768 × 1024 px; retrato fluido con proporción original, carga diferida y texto alternativo localizado; dos columnas en escritorio y disposición vertical en móvil; retrato documentado como maestro aprobado para la futura deconstrucción geométrica.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check` completados correctamente; la comparación de píxeles entre PNG y WebP sin pérdida dio 0 diferencias. En navegador se revisaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080: se mantuvieron la proporción 3:4 y las composiciones responsive previstas, sin desbordamiento horizontal ni errores de consola.
+
 ### PORTFOLIO-006 — Componentes de contenido y proyectos
 
 - **Estado:** pendiente.

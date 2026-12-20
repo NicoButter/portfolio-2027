@@ -23,7 +23,7 @@ interface LandingContent {
     conclusion: string;
     portrait: string;
   };
-  skills: { description: string; visual: string; areas: readonly string[] };
+  skills: { description: string; portrait: string; areas: readonly string[] };
   developments: {
     description: string;
     brand: string;
@@ -71,7 +71,8 @@ export const content: Record<Locale, LandingContent> = {
     skills: {
       description:
         'Un espacio para explorar conocimientos, herramientas y capacidades.',
-      visual: 'Espacio reservado para el retrato cibernético',
+      portrait:
+        'Retrato cibernético de Nicolas con expresiones matemáticas luminosas.',
       areas: [
         'Frontend',
         'Backend',
@@ -140,7 +141,8 @@ export const content: Record<Locale, LandingContent> = {
     },
     skills: {
       description: 'A space to explore knowledge, tools and capabilities.',
-      visual: 'Space reserved for the cybernetic portrait',
+      portrait:
+        'Cybernetic portrait of Nicolas with glowing mathematical expressions.',
       areas: [
         'Frontend',
         'Backend',

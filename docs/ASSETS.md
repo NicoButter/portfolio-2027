@@ -35,3 +35,7 @@ La composición original es horizontal: al cubrir pantallas verticales se recort
 ## Retrato de About Me
 
 `public/assets/portraits/about-nicolas.webp` es una conversión WebP sin pérdida de 1122 × 1402 píxeles del retrato proporcionado por el propietario para About Me. Se carga diferidamente, conserva el encuadre original y cuenta con texto alternativo en los idiomas preparados.
+
+## Retrato maestro de Skills — PORTFOLIO-005B
+
+`public/assets/portraits/skills-portrait.webp` es la conversión WebP sin pérdida de 768 × 1024 píxeles de la imagen proporcionada y aprobada por el propietario para Skills — Inside My Mind. Es el retrato maestro aprobado para la futura deconstrucción geométrica; se conserva intacta su geometría facial y el original permanece fuera del repositorio. La imagen se carga de forma diferida, con texto alternativo localizado y proporción reservada 3:4. La estructura de Skills permite superponer futuras capas alineadas sin recortar la imagen; no incluye segmentación ni animación en PORTFOLIO-005B.
