@@ -1,53 +1,91 @@
 <script lang="ts">
   import Container from '../components/Container.svelte';
-  import SectionHeading from '../components/SectionHeading.svelte';
-  import { content, defaultLocale, projectNames } from '../data/content';
+  import ProjectPanel from '../components/ProjectPanel.svelte';
+  import ProjectSelector from '../components/ProjectSelector.svelte';
+  import { content, defaultLocale, type Locale } from '../data/content';
   import { navigation } from '../data/navigation';
-  const copy = content[defaultLocale].developments;
+  import { projects, type Project } from '../data/projects';
+
+  let { locale = defaultLocale }: { locale?: Locale } = $props();
+  const copy = $derived(content[locale].developments);
   const section = navigation[3];
+  let project = $state<Project>(projects[0]);
 </script>
 
 <section
   id={section.id}
-  class="section surface-midnight"
+  lang={locale}
+  class="section ecosystem"
   aria-labelledby="developments-title"
 >
   <Container>
-    <SectionHeading
-      id="developments-title"
-      identifier={`04 / ${section.label}`}
-      title={section.subtitle}
-      description={copy.description}
+    <header class="editorial">
+      <div>
+        <p class="technical-label accent-text">04 / {section.label}</p>
+        <h2 id="developments-title" class="type-display" lang="en">
+          From Ideas to Reality
+        </h2>
+        <p class="type-lead muted">{copy.description}</p>
+      </div>
+      <div class="brand-lockup">
+        <img
+          src={`${import.meta.env.BASE_URL}assets/brand/logos/vetrabyte.webp`}
+          width="2172"
+          height="724"
+          alt="Vetrabyte — Software Development"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </header>
+    <ProjectSelector
+      {projects}
+      active={project.id}
+      label={copy.catalog}
+      select={(selected) => (project = selected)}
     />
-    <div class="brand-layout section-content">
-      <div>
-        <p class="technical-label accent-text">
-          Vetrabyte / Software development
-        </p>
-        <h3 class="type-display brand-name">Vetrabyte</h3>
-        <p class="type-lead muted measure">{copy.brand}</p>
-      </div>
-      <div class="logo-placeholder" role="img" aria-label={copy.logo}>
-        <span class="placeholder-marker" aria-hidden="true">+</span><span
-          class="technical-label"
-        >
-          {copy.logo}
-        </span>
-      </div>
-    </div>
-    <div class="project-area">
-      <div>
-        <p class="technical-label accent-text">01 / {copy.featured}</p>
-        <h3 class="type-h3">{copy.featured}</h3>
-        <p class="muted type-body">{copy.pending}</p>
-      </div>
-      <div>
-        <p class="technical-label accent-text">02 / {copy.catalog}</p>
-        <h3 class="type-h3">{copy.catalog}</h3>
-        <ul class="project-list">
-          {#each projectNames as project (project)}<li>{project}</li>{/each}
-        </ul>
-      </div>
-    </div>
+    <ProjectPanel {project} {locale} />
   </Container>
 </section>
+
+<style>
+  .ecosystem {
+    background:
+      radial-gradient(ellipse at 86% 0%, #005bff1a, transparent 52%),
+      var(--color-surface);
+  }
+
+  .editorial {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(1rem, 5vw, 5rem);
+  }
+
+  .editorial h2 {
+    max-width: 12ch;
+    margin-block: 0.55rem;
+  }
+
+  .brand-lockup {
+    width: min(100%, 28rem);
+    justify-self: end;
+    align-self: start;
+  }
+
+  .brand-lockup img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 700px) {
+    .editorial {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .brand-lockup {
+      justify-self: start;
+      width: min(100%, 21rem);
+    }
+  }
+</style>

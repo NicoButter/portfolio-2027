@@ -258,8 +258,7 @@ body {
 .section-content {
   margin-top: var(--space-6);
 }
-.portrait-placeholder,
-.logo-placeholder {
+.portrait-placeholder {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -275,8 +274,7 @@ body {
   font-size: 1.5rem;
   line-height: 1;
 }
-.about-layout,
-.brand-layout {
+.about-layout {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(2rem, 7vw, 7rem);
@@ -307,36 +305,6 @@ body {
   padding-block: var(--space-3);
   border-bottom: var(--border-thin);
 }
-.brand-name {
-  margin-block: var(--space-3);
-}
-.logo-placeholder {
-  min-height: clamp(15rem, 32vw, 24rem);
-  background: var(--color-background);
-}
-.project-area {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: var(--space-5);
-  margin-top: var(--space-6);
-  padding-top: var(--space-4);
-  border-top: var(--border-thin);
-}
-.project-area h3 {
-  margin-block: var(--space-2);
-}
-.project-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 var(--space-4);
-  margin-top: var(--space-3);
-}
-.project-list li {
-  padding-block: var(--space-2);
-  border-bottom: var(--border-thin);
-  font-size: var(--size-lead);
-  overflow-wrap: anywhere;
-}
 .lab-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -365,8 +333,6 @@ body {
 @media (max-width: 700px) {
   .section-heading,
   .about-layout,
-  .brand-layout,
-  .project-area,
   .contact-content {
     grid-template-columns: 1fr;
   }

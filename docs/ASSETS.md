@@ -58,3 +58,19 @@ Cada archivo local `<nombre>.svg` corresponde a `icons/<nombre>/<nombre>-origina
 ## Retrato de Leticia — PORTFOLIO-005E.2
 
 `public/assets/portraits/leticia-cyberpunk.webp` deriva exclusivamente del PNG «Leticia_ Guerrera Cyberpunk de Neón» proporcionado por el usuario. Se codificó en WebP con calidad 90 y se retiraron los metadatos. Conserva las dimensiones de 941 × 1672 px y el encuadre, sin retoque facial ni recorte. Pesa 492.958 bytes frente a los 3.004.827 bytes del PNG. La presentación usa ajuste `contain` y un fundido CSS en el borde inferior.
+
+## Vetrabyte Ecosystem — PORTFOLIO-006A
+
+`public/assets/brand/logos/vetrabyte.webp` procede del archivo `logo-2027.png` proporcionado por el propietario. La conversión WebP sin pérdida conserva las dimensiones de 2172 × 724 px, la composición y todos los píxeles comparados. Pesa 811.830 bytes.
+
+| Producto | Directorio bajo `public/assets/projects/` | Recursos pendientes |
+| --- | --- | --- |
+| Rúnica | `runika/` | Logo original y capturas |
+| Caelis | `caelis/` | Logo original y capturas |
+| Sonar | `sonar/` | Logo original y capturas |
+| Kinetra | `kinetra/` | Logo original y capturas |
+| Redux | `redux/` | Logo original y capturas |
+| BeaconChat | `beaconchat/` | Logo original y capturas |
+| ViajeSeguro | `viajeseguro/` | Logo original y capturas |
+
+Los directorios vacíos quedan documentados para incorporar los recursos confirmados. Por ahora el selector y el panel muestran el nombre comercial de cada producto.

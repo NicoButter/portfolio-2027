@@ -107,6 +107,10 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. En Chromium se probaron 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. Se verificaron la salida de las piezas, la revelación, la reversión, la navegación por anclas, la adaptación al visor y el movimiento reducido. Se capturaron los estados 0 %, 25 %, 50 %, 75 % y 100 % a 1440 × 900. El único error de consola observado fue el 404 preexistente del favicon.
 - **Peso medido:** 4.751.247 bytes en archivos de producción. El WebP de Leticia aporta 492.958 bytes. Respecto de 005E.1, JavaScript y CSS crecen 1.750 y 937 bytes, respectivamente.
 
+### PORTFOLIO-005F — Revisión cinematográfica
+
+- **Estado:** aplazado hasta una revisión cinematográfica posterior.
+
 ### PORTFOLIO-006 — Componentes de contenido y proyectos
 
 - **Estado:** pendiente.
@@ -114,6 +118,14 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Dependencias:** PORTFOLIO-003, PORTFOLIO-004 y PORTFOLIO-005.
 - **Aceptación:** contenido separado de presentación, datos confirmados o marcados como provisionales, secciones legibles sin imágenes definitivas.
 - **Validación:** tipos, build, revisión de contenido, teclado y responsive.
+
+### PORTFOLIO-006A — Vetrabyte Ecosystem
+
+- **Estado:** implementado, pendiente de revisión visual.
+- **Alcance:** encabezado editorial, logo original de Vetrabyte y selector para siete productos con Rúnica como selección inicial. Un panel compartido muestra los datos confirmados. La transición de marca mediante desplazamiento y escala queda pendiente.
+- **Recursos pendientes:** logos originales y capturas de los siete productos. El catálogo usa los nombres confirmados mientras se reúnen los recursos.
+- **Validación:** tipos, lint, build y `git diff --check`. Chromium verificó el ancla, las siete selecciones y la estabilidad del panel a 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. También se probaron hover, clic, toque, teclado, movimiento reducido y la variante en inglés del componente.
+- **Peso:** build estático de 5.569.123 bytes. El WebP de Vetrabyte aporta 811.830 bytes.
 
 ## Fase II — Producción visual
 
@@ -133,13 +145,10 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** composición 2.5D progresiva y reversible, habilidades legibles y alternativa estática.
 - **Validación:** scroll, movimiento reducido, responsive, carga y rendimiento de la composición.
 
-### PORTFOLIO-009 — Despiece del logo Vetrabyte
+### PORTFOLIO-009 — Transición de marca Vetrabyte
 
-- **Estado:** pendiente.
-- **Objetivo y alcance:** producir la composición del monograma original para revelar proyectos.
-- **Dependencias:** fase I completada y logo original autorizado.
-- **Aceptación:** despiece reversible en Proyectos, geometría, proporciones y tipografía del logo respetadas, contenido accesible sin animación.
-- **Validación:** fidelidad al original, scroll, movimiento reducido y responsive.
+- **Estado:** pendiente. PORTFOLIO-006A cambió la dirección artística del despiece a una transición de marca.
+- **Objetivo y alcance:** preparar una transición de desplazamiento y escala desde el contenedor del logo original, preservando sus proporciones y la legibilidad del catálogo.
 
 ### PORTFOLIO-010 — Recursos gráficos de proyectos y Labs
 

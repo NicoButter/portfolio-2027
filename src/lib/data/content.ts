@@ -47,11 +47,11 @@ interface LandingContent {
   };
   developments: {
     description: string;
-    brand: string;
-    logo: string;
-    featured: string;
     catalog: string;
     pending: string;
+    category: string;
+    status: string;
+    technologies: string;
   };
   lab: { description: string; areas: readonly string[] };
   contact: { description: string; invitation: string; pending: string };
@@ -114,12 +114,12 @@ export const content: Record<Locale, LandingContent> = {
       },
     },
     developments: {
-      description: 'Ideas que toman forma a través del desarrollo de software.',
-      brand: 'Vetrabyte es la marca de desarrollo de software de Nicolas.',
-      logo: 'Espacio reservado para el logo original de Vetrabyte',
-      featured: 'Proyectos destacados',
-      catalog: 'Catálogo de desarrollos',
-      pending: 'Detalles de los proyectos pendientes de confirmación.',
+      description: 'Diferentes desafíos. Una misma visión.',
+      catalog: 'Proyectos de Vetrabyte',
+      pending: 'Detalles del proyecto pendientes de confirmación.',
+      category: 'Categoría',
+      status: 'Estado del proyecto',
+      technologies: 'Tecnologías',
     },
     lab: {
       description:
@@ -194,12 +194,12 @@ export const content: Record<Locale, LandingContent> = {
       },
     },
     developments: {
-      description: 'Ideas taking shape through software development.',
-      brand: 'Vetrabyte is Nicolas’s software development brand.',
-      logo: 'Space reserved for the original Vetrabyte logo',
-      featured: 'Featured projects',
-      catalog: 'Development catalog',
+      description: 'Different challenges. One vision.',
+      catalog: 'Vetrabyte projects',
       pending: 'Project details awaiting confirmation.',
+      category: 'Category',
+      status: 'Project status',
+      technologies: 'Technologies',
     },
     lab: {
       description:
@@ -221,13 +221,4 @@ export const content: Record<Locale, LandingContent> = {
   },
 };
 
-export const projectNames = [
-  'Rúnica',
-  'Caelis',
-  'Sonar',
-  'Kinetra',
-  'Redux',
-  'BeaconChat',
-  'ViajeSeguro',
-] as const;
 export const contactChannels = ['GitHub', 'LinkedIn', 'Email'] as const;
