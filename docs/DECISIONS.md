@@ -35,3 +35,11 @@ La orientación vigente es **Portfolio 2027**, con el lema **Beyond the Interfac
 ## D-009 — Infraestructura antes de producción visual
 
 El roadmap se divide en infraestructura, producción visual e integración y lanzamiento. Primero se construyen sistema de diseño, secciones, navegación, componentes y mecanismos de animación; las imágenes definitivas se generan e incorporan posteriormente. En infraestructura se emplean solo recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios; no se generan ni descargan imágenes ni se incorporan fotografías provisionales de terceros. Se mantienen el stack y las restricciones técnicas aprobados.
+
+## D-010 — Arquitectura de información e idiomas
+
+El orden y los identificadores vigentes son Home `#home`, About Me `#about`, Skills `#skills`, Developments `#developments`, Lab `#lab` y Contact `#contact`, con nombres de navegación en inglés para ambos idiomas. Esta decisión precisa y prevalece sobre los nombres anteriores de D-008; conserva sus propósitos, la identidad personal y las ubicaciones de los despieces. El idioma predeterminado es `es-AR` y el secundario `en`. Datos de navegación y textos traducibles se mantienen tipados y separados de los componentes; sin router, biblioteca de internacionalización, selector, persistencia ni mecanismo global en PORTFOLIO-002. Los contenidos profesionales no proporcionados no se inventan ni traducen. Véase [INFORMATION-ARCHITECTURE.md](INFORMATION-ARCHITECTURE.md).
+
+## D-011 — Fundamentos visuales sin recursos externos
+
+Los tokens CSS son la fuente única de valores y se exponen a Tailwind mediante `@theme inline`. Las familias Space Grotesk, Inter y JetBrains Mono quedan preparadas con fallbacks locales; los WOFF2 se incorporarán posteriormente, sin descargas ni peticiones externas en esta etapa. La muestra de componentes es provisional y no constituye el hero ni la navegación final.

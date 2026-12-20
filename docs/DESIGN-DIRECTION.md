@@ -14,16 +14,16 @@
 | Cian | `#00D9FF` |
 | Titanio | `#F5F8FC` |
 
-Son valores de partida, sujetos a refinamiento y comprobación de contraste durante PORTFOLIO-002.
+La paleta implementada y sus roles de contraste se detallan en [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md).
 
 ## Secciones
 
-- **Hero:** pantalla completa y composición editorial; retrato humano hiperrealista de Nicolas con gorra negra identificada con Vetrabyte y ropa negra contemporánea, luz azul eléctrica y cian. La identidad personal de Nicolas ocupa el primer plano; navegación minimalista, “Beyond the Interface”, “Portfolio 2027” e indicador de desplazamiento. Sin despiece cibernético en el retrato del Hero.
-- **Sobre mí:** presentación profesional, trayectoria, filosofía de desarrollo e identidad tecnológica basadas en contenido confirmado.
-- **Skills:** retrato cibernético con despiece progresivo al desplazar y componentes internos vinculados a habilidades; composición 2.5D con capas independientes.
-- **Proyectos:** despiece progresivo del monograma original para revelar proyectos, con descripción, tecnologías, capturas y enlaces cuando estén disponibles.
-- **Labs:** investigaciones, prototipos, experimentos, ideas y desarrollos futuros.
-- **Contacto:** canales personales y profesionales y enlaces externos confirmados.
+- **Home — Beyond the Interface:** pantalla completa y composición editorial; retrato humano hiperrealista de Nicolas con gorra negra identificada con Vetrabyte y ropa negra contemporánea, luz azul eléctrica y cian. La identidad personal de Nicolas ocupa el primer plano; navegación minimalista, “Beyond the Interface”, “Portfolio 2027” e indicador de desplazamiento. Sin despiece cibernético en el retrato del Hero.
+- **About Me — The Human Behind the Code:** presentación profesional, trayectoria, filosofía de desarrollo e identidad tecnológica basadas en contenido confirmado.
+- **Skills — Inside My Mind:** retrato cibernético con despiece progresivo al desplazar y componentes internos vinculados a habilidades; composición 2.5D con capas independientes.
+- **Developments — Engineering Ideas into Reality:** despiece progresivo del monograma original para revelar proyectos, con descripción, tecnologías, capturas y enlaces cuando estén disponibles.
+- **Lab — Beyond the Known:** investigaciones, prototipos, experimentos, software libre, documentación técnica, publicaciones, ideas y desarrollos futuros.
+- **Contact — Let's Build Something:** canales personales y profesionales y enlaces externos confirmados.
 
 La fase de infraestructura utiliza únicamente recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios; no se generan ni descargan imágenes ni se emplean fotografías provisionales de terceros. Los recursos definitivos se producirán en la fase visual posterior.
 

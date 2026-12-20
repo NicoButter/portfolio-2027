@@ -17,7 +17,9 @@
 
 ## Convenciones
 
-- El proyecto es Portfolio 2027, una landing personal y profesional de Nicolas en español, con el lema Beyond the Interface; Vetrabyte es su marca de software y una identidad secundaria.
+- El proyecto es Portfolio 2027, una landing personal y profesional de Nicolas en `es-AR` por defecto y preparada para `en`, con el lema Beyond the Interface; Vetrabyte es su marca de software y una identidad secundaria.
+- Mantener el orden Home `#home`, About Me `#about`, Skills `#skills`, Developments `#developments`, Lab `#lab` y Contact `#contact`; la navegación usa esos nombres en inglés y datos centralizados. Consultar [INFORMATION-ARCHITECTURE.md](docs/INFORMATION-ARCHITECTURE.md).
+- Mantener textos traducibles separados de los componentes; no inventar ni traducir contenido profesional no proporcionado. No incorporar bibliotecas de internacionalización ni router.
 - Documentar en español; usar identificadores técnicos y nombres de archivos en inglés.
 - Mantener componentes pequeños, contenido y datos separados de presentación y animación, y recursos gráficos independientes. Evitar dependencias y abstracciones prematuras.
 - Durante la fase de infraestructura usar solo recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando hagan falta; no generar ni descargar imágenes ni usar fotografías provisionales de terceros. La producción visual definitiva corresponde a la fase posterior.

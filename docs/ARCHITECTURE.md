@@ -2,7 +2,7 @@
 
 ## Alcance
 
-Una única landing estática personal y profesional de Nicolas, en español, sin aplicación administrativa ni plataforma de gestión. Vetrabyte es su marca de desarrollo de software y una identidad secundaria. Las secciones previstas son Hero (identidad personal), Sobre mí (trayectoria y filosofía), Skills (conocimientos y habilidades), Proyectos (desarrollos personales y ecosistema Vetrabyte), Labs (investigación, experimentación e ideas) y Contacto (canales personales y profesionales). La infraestructura se construirá antes de la producción visual definitiva.
+Una única landing estática personal y profesional de Nicolas, con `es-AR` como idioma predeterminado y `en` como secundario, sin aplicación administrativa ni plataforma de gestión. Vetrabyte es su marca de desarrollo de software y una identidad secundaria. Las secciones son Home, About Me, Skills, Developments, Lab y Contact, en ese orden; sus identificadores y propósitos se detallan en [INFORMATION-ARCHITECTURE.md](INFORMATION-ARCHITECTURE.md). La infraestructura se construirá antes de la producción visual definitiva.
 
 ## Stack aprobado
 
@@ -13,6 +13,7 @@ No se incorporarán backend, base de datos, SvelteKit, Three.js, Blender, WebGL,
 ## Organización prevista
 
 - Componentes pequeños por responsabilidad y sección; estructura ampliada por incrementos según necesidad.
+- Navegación e idiomas definidos en datos tipados centralizados, sin router ni biblioteca de internacionalización; selector y mecanismo global quedan para etapas posteriores.
 - Contenido y datos de habilidades y proyectos independientes de los componentes visuales; enlaces y afirmaciones sujetos a información confirmada.
 - Animaciones separadas de contenido y presentación, con inicialización y limpieza apropiadas al ciclo de vida. ScrollTrigger debe ser reversible y respetar movimiento reducido.
 - Recursos gráficos independientes y reutilizables, con carga diferida para los pesados que no sean críticos. Reservar dimensiones para evitar cambios de layout.

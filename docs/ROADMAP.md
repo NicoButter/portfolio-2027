@@ -22,7 +22,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-001A — Corrección de identidad y planificación
 
-- **Estado:** completado; pendiente de revisión del propietario.
+- **Estado:** completado y aprobado por el propietario.
 - **Objetivo y alcance:** establecer la identidad personal, actualizar textos provisionales y reorganizar el roadmap por fases.
 - **Dependencias:** PORTFOLIO-001 aprobado.
 - **Aceptación:** Nicolas es el protagonista, Vetrabyte identidad secundaria, pantalla y documentación coherentes, decisiones históricas conservadas y sin nuevas funcionalidades.
@@ -30,16 +30,16 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-002 — Sistema de diseño y tipografía
 
-- **Estado:** pendiente de autorización.
-- **Objetivo y alcance:** definir fundamentos visuales, tipografía y reglas de interfaz para el portfolio personal.
+- **Estado:** implementación y validaciones automáticas completadas; revisión visual en navegador pendiente por indisponibilidad del navegador.
+- **Objetivo y alcance:** definir fundamentos visuales, tipografía, componentes y muestra provisional; documentar la arquitectura de información y preparar datos tipados en `es-AR` y `en`, sin implementar navegación ni selector.
 - **Dependencias:** PORTFOLIO-001A.
-- **Aceptación:** fundamentos coherentes, responsive y accesibles, documentados y sin imágenes definitivas.
+- **Aceptación:** fundamentos documentados y sin imágenes definitivas; datos de navegación e idiomas preparados, sin secciones ni navegación implementadas. La revisión visual y de accesibilidad en navegador queda pendiente.
 - **Validación:** revisión visual a distintos tamaños y contraste de combinaciones utilizadas.
 
 ### PORTFOLIO-003 — Estructura completa de la landing
 
 - **Estado:** pendiente.
-- **Objetivo y alcance:** estructurar Hero, Sobre mí, Skills, Proyectos, Labs y Contacto con contenido confirmado o provisional explícito.
+- **Objetivo y alcance:** estructurar Home, About Me, Skills, Developments, Lab y Contact con contenido confirmado o provisional explícito.
 - **Dependencias:** PORTFOLIO-002.
 - **Aceptación:** secciones semánticas en el orden previsto, identidad personal clara y recursos provisionales ligeros.
 - **Validación:** revisión de estructura, contenido, responsive y disponibilidad sin animación.
@@ -47,7 +47,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 ### PORTFOLIO-004 — Navegación y comportamiento responsive
 
 - **Estado:** pendiente.
-- **Objetivo y alcance:** conectar las secciones mediante navegación y adaptar la experiencia a distintos tamaños.
+- **Objetivo y alcance:** conectar las secciones mediante anclas, sección activa y navegación responsive; respetar movimiento reducido y enlaces directos, sin router.
 - **Dependencias:** PORTFOLIO-003.
 - **Aceptación:** navegación funcional con teclado, foco visible y adaptación desde 320 px sin desbordamiento horizontal.
 - **Validación:** teclado y tamaños móviles, tablet y escritorio.
