@@ -2,7 +2,7 @@
 
 Landing personal y profesional de Nicolas, protagonista del portfolio, para presentar su trabajo, habilidades e iniciativas tecnológicas mediante una experiencia editorial cinematográfica. Vetrabyte es su marca de desarrollo de software y una identidad secundaria dentro del portfolio. El idioma predeterminado es español de Argentina (`es-AR`), con inglés (`en`) preparado como idioma secundario.
 
-PORTFOLIO-000, PORTFOLIO-001 y PORTFOLIO-001A están aprobados. PORTFOLIO-002 estableció el sistema de diseño. PORTFOLIO-003 incorpora la estructura provisional de las seis secciones, con contenido y recursos definitivos pendientes; la navegación principal corresponde a un incremento posterior. La infraestructura se completará antes de producir imágenes definitivas.
+PORTFOLIO-000, PORTFOLIO-001 y PORTFOLIO-001A están aprobados. PORTFOLIO-002 estableció el sistema de diseño. PORTFOLIO-003 incorpora la estructura provisional de las seis secciones, con contenido y recursos definitivos pendientes; PORTFOLIO-004 añade navegación principal responsive y persistente; la revisión en navegador permanece pendiente. La infraestructura se completará antes de producir imágenes definitivas.
 
 ## Documentación
 

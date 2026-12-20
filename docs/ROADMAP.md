@@ -38,7 +38,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-003 — Estructura completa de la landing
 
-- **Estado:** implementación y validaciones automáticas completadas; revisión en navegador pendiente por indisponibilidad del navegador.
+- **Estado:** estructura visual general aprobada por el propietario mediante capturas de escritorio; pruebas en navegador pendientes.
 - **Objetivo y alcance:** estructurar Home, About Me, Skills, Developments, Lab y Contact con contenido confirmado o provisional explícito.
 - **Dependencias:** PORTFOLIO-002.
 - **Aceptación:** secciones semánticas en el orden previsto, identidad personal clara y recursos provisionales ligeros.
@@ -46,7 +46,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-004 — Navegación y comportamiento responsive
 
-- **Estado:** pendiente.
+- **Estado:** implementación y validaciones automáticas completadas; verificaciones en navegador pendientes por indisponibilidad del navegador.
 - **Objetivo y alcance:** conectar las secciones mediante anclas, sección activa y navegación responsive; respetar movimiento reducido y enlaces directos, sin router.
 - **Dependencias:** PORTFOLIO-003.
 - **Aceptación:** navegación funcional con teclado, foco visible y adaptación desde 320 px sin desbordamiento horizontal.

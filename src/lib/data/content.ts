@@ -3,6 +3,13 @@ export const defaultLocale: Locale = 'es-AR';
 
 interface LandingContent {
   metaDescription: string;
+  navigation: {
+    label: string;
+    open: string;
+    close: string;
+    home: string;
+    skip: string;
+  };
   home: {
     role: string;
     introduction: string;
@@ -31,6 +38,13 @@ interface LandingContent {
 
 export const content: Record<Locale, LandingContent> = {
   'es-AR': {
+    navigation: {
+      label: 'Navegación principal',
+      open: 'Abrir menú',
+      close: 'Cerrar menú',
+      home: 'Volver a Home',
+      skip: 'Saltar al contenido principal',
+    },
     metaDescription:
       'Portfolio personal de Nicolas, dedicado al desarrollo de software, proyectos e ideas.',
     home: {
@@ -89,6 +103,13 @@ export const content: Record<Locale, LandingContent> = {
     },
   },
   en: {
+    navigation: {
+      label: 'Main navigation',
+      open: 'Open menu',
+      close: 'Close menu',
+      home: 'Back to Home',
+      skip: 'Skip to main content',
+    },
     metaDescription:
       'Nicolas’s personal portfolio, dedicated to software development, projects and ideas.',
     home: {

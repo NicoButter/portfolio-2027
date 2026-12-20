@@ -1,5 +1,6 @@
 <script lang="ts">
   import { content, defaultLocale } from './lib/data/content';
+  import MainNavigation from './lib/components/MainNavigation.svelte';
   import HomeSection from './lib/sections/HomeSection.svelte';
   import AboutSection from './lib/sections/AboutSection.svelte';
   import SkillsSection from './lib/sections/SkillsSection.svelte';
@@ -12,7 +13,11 @@
   <meta name="description" content={content[defaultLocale].metaDescription} />
 </svelte:head>
 
-<main>
+<a class="skip-link" href="#main-content">
+  {content[defaultLocale].navigation.skip}
+</a>
+<MainNavigation />
+<main id="main-content" tabindex="-1">
   <HomeSection />
   <AboutSection />
   <SkillsSection />

@@ -7,7 +7,7 @@ export interface NavigationItem {
   subtitle: string;
 }
 
-// Identidad visual compartida por ambos idiomas; aún no se representa navegación.
+// Identidad visual compartida por ambos idiomas.
 export const navigation: readonly NavigationItem[] = [
   { id: 'home', label: 'Home', subtitle: 'Beyond the Interface' },
   { id: 'about', label: 'About Me', subtitle: 'The Human Behind the Code' },
