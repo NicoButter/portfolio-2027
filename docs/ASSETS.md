@@ -2,7 +2,7 @@
 
 ## Organización prevista
 
-La estructura siguiente es una convención para etapas futuras; estas carpetas y recursos todavía no se han creado. La ubicación definitiva dentro del frontend se resolverá en PORTFOLIO-001.
+La estructura siguiente es una convención para organizar recursos futuros, adaptable a `public/assets/` y a las necesidades de cada incremento; las carpetas vacías no se versionan artificialmente. Durante la infraestructura solo se usarán recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios. No generar ni descargar imágenes ni incorporar fotografías provisionales de terceros; los recursos definitivos corresponden a la fase de producción visual posterior.
 
 ```text
 assets/

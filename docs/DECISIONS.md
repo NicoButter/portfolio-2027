@@ -27,3 +27,11 @@ PORTFOLIO-000 se limita a documentación: no se instalan dependencias, inicializ
 ## D-007 — Base de frontend
 
 PORTFOLIO-001 inicializa directamente en la raíz con npm, Vite y la integración oficial de Tailwind para Vite. La pantalla provisional es la única interfaz; no inicializa GSAP ni ScrollTrigger al cargar. Se usa `@lucide/svelte`, paquete oficial vigente, porque `lucide-svelte` está obsoleto. ESLint y Prettier comprueban el código y la configuración del frontend. Las carpetas futuras vacías no se versionan artificialmente.
+
+## D-008 — Identidad personal y jerarquía
+
+La orientación vigente es **Portfolio 2027**, con el lema **Beyond the Interface**: una landing personal y profesional en español cuyo protagonista es Nicolas. Vetrabyte es su marca de desarrollo de software y una identidad secundaria, no la identidad principal del sitio. El Hero presenta a Nicolas; Sobre mí, su trayectoria y filosofía; Skills, sus conocimientos; Proyectos, sus desarrollos y el ecosistema Vetrabyte; Labs, sus experimentos e ideas; y Contacto, sus canales personales y profesionales. El despiece facial queda exclusivamente en Skills y el del logo original en Proyectos. Esta decisión aclara y prevalece sobre cualquier formulación anterior que sugiera una identidad institucional. No se inventarán datos personales ni profesionales.
+
+## D-009 — Infraestructura antes de producción visual
+
+El roadmap se divide en infraestructura, producción visual e integración y lanzamiento. Primero se construyen sistema de diseño, secciones, navegación, componentes y mecanismos de animación; las imágenes definitivas se generan e incorporan posteriormente. En infraestructura se emplean solo recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios; no se generan ni descargan imágenes ni se incorporan fotografías provisionales de terceros. Se mantienen el stack y las restricciones técnicas aprobados.

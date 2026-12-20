@@ -1,8 +1,8 @@
-# Vetrabyte Portfolio 2027 — Beyond the Interface
+# Portfolio 2027 — Beyond the Interface
 
-Landing personal y profesional de Nicolas para presentar su trabajo, habilidades, marca Vetrabyte y futuras iniciativas tecnológicas mediante una experiencia editorial cinematográfica.
+Landing personal y profesional de Nicolas, protagonista del portfolio, para presentar su trabajo, habilidades e iniciativas tecnológicas mediante una experiencia editorial cinematográfica. Vetrabyte es su marca de desarrollo de software y una identidad secundaria dentro del portfolio. El idioma principal es español.
 
-PORTFOLIO-000 está aprobado. PORTFOLIO-001 proporciona una pantalla provisional para verificar la infraestructura; la revisión visual en navegador permanece pendiente.
+PORTFOLIO-000 y PORTFOLIO-001 están aprobados por el propietario. PORTFOLIO-001 proporciona una pantalla provisional; PORTFOLIO-001A corrige la identidad y reorganiza el roadmap. La infraestructura se completará antes de producir imágenes definitivas.
 
 ## Documentación
 

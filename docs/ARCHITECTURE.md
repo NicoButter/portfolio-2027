@@ -2,17 +2,17 @@
 
 ## Alcance
 
-Una única landing estática, sin aplicación administrativa ni plataforma de gestión. Las secciones previstas son Hero, Sobre mí, Skills, Proyectos, Vetrabyte Labs y Contacto. La implementación comienza en PORTFOLIO-001; esta estructura es una guía, no un árbol de archivos ya existente.
+Una única landing estática personal y profesional de Nicolas, en español, sin aplicación administrativa ni plataforma de gestión. Vetrabyte es su marca de desarrollo de software y una identidad secundaria. Las secciones previstas son Hero (identidad personal), Sobre mí (trayectoria y filosofía), Skills (conocimientos y habilidades), Proyectos (desarrollos personales y ecosistema Vetrabyte), Labs (investigación, experimentación e ideas) y Contacto (canales personales y profesionales). La infraestructura se construirá antes de la producción visual definitiva.
 
 ## Stack aprobado
 
-Svelte 5 y Vite, TypeScript en modo estricto, Tailwind CSS 4, GSAP con ScrollTrigger, CSS 3D, SVG y recursos WebP/AVIF. Canvas HTML5 se reserva para una necesidad justificada; Lucide es opcional. Se seleccionarán versiones estables y compatibles durante la inicialización. Nginx servirá el build estático en una etapa posterior.
+Svelte 5 y Vite, TypeScript en modo estricto, Tailwind CSS 4, GSAP con ScrollTrigger, CSS 3D, SVG y recursos WebP/AVIF. Canvas HTML5 se reserva para una necesidad justificada; Lucide es opcional. Las versiones efectivamente instaladas están registradas en el README y el lockfile. Nginx servirá el build estático en una etapa posterior.
 
 No se incorporarán backend, base de datos, SvelteKit, Three.js, Blender, WebGL, Docker, CMS, autenticación ni PWA sin una modificación justificada y aprobada de estas decisiones.
 
 ## Organización prevista
 
-- Componentes pequeños por responsabilidad y sección; estructura definitiva durante la inicialización.
+- Componentes pequeños por responsabilidad y sección; estructura ampliada por incrementos según necesidad.
 - Contenido y datos de habilidades y proyectos independientes de los componentes visuales; enlaces y afirmaciones sujetos a información confirmada.
 - Animaciones separadas de contenido y presentación, con inicialización y limpieza apropiadas al ciclo de vida. ScrollTrigger debe ser reversible y respetar movimiento reducido.
 - Recursos gráficos independientes y reutilizables, con carga diferida para los pesados que no sean críticos. Reservar dimensiones para evitar cambios de layout.
@@ -20,4 +20,4 @@ No se incorporarán backend, base de datos, SvelteKit, Three.js, Blender, WebGL,
 
 ## Composiciones futuras
 
-El Hero utilizará un retrato humano independiente de textos y navegación. Skills compondrá capas transparentes 2.5D de un retrato cibernético con CSS y GSAP; Proyectos aplicará un despiece progresivo al monograma original. Ambos se planificarán con recursos independientes y estados legibles sin animación. No se implementan en este incremento.
+El Hero priorizará la identidad personal de Nicolas y utilizará posteriormente un retrato humano independiente de textos y navegación. Durante la infraestructura se emplearán solo recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas; no se generarán ni descargarán imágenes ni se usarán fotografías provisionales de terceros. Skills compondrá capas transparentes 2.5D de un retrato cibernético con CSS y GSAP; Proyectos aplicará un despiece progresivo al monograma original. Ambos se planificarán con recursos independientes y estados legibles sin animación. No se implementan en este incremento.

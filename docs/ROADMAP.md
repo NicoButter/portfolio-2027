@@ -1,83 +1,137 @@
 # Roadmap
 
-Cada incremento requiere autorización antes de iniciarse. Los criterios indican condiciones de aceptación; las validaciones deben registrar resultados y limitaciones. Los contenidos y recursos definitivos dependen de información y aprobaciones disponibles.
+Cada incremento requiere autorización antes de iniciarse. Los criterios indican condiciones de aceptación; las validaciones deben registrar resultados y limitaciones. El contenido y los recursos definitivos dependen de información y aprobaciones disponibles. Durante la infraestructura se usarán solo recursos provisionales ligeros, contenedores CSS, siluetas o formas geométricas cuando sean necesarios, sin generar ni descargar imágenes ni usar fotografías provisionales de terceros.
 
-## PORTFOLIO-000 — Fundación y documentación
+## Fase I — Infraestructura
+
+### PORTFOLIO-000 — Fundación documental
 
 - **Estado:** completado y aprobado.
-- **Objetivo:** establecer límites, dirección y forma de trabajo.
-- **Alcance:** documentación del proyecto, arquitectura, decisiones, recursos, calidad e instrucciones para agentes.
-- **Aceptación:** documentos solicitados coherentes, stack y dirección registrados, roadmap y restricciones definidos, sin implementación funcional.
-- **Validación:** comprobar archivos, coherencia y estado del repositorio; no corresponden build ni mediciones de interfaz.
+- **Objetivo y alcance:** establecer documentación, dirección y límites técnicos.
+- **Dependencias:** ninguna.
+- **Aceptación:** documentación coherente, stack y restricciones registrados, sin implementación funcional.
+- **Validación:** revisión documental y estado del repositorio.
 
-## PORTFOLIO-001 — Inicialización del frontend
+### PORTFOLIO-001 — Inicialización del frontend
 
-- **Estado:** implementación y comprobaciones automatizadas completadas; validación visual en navegador pendiente por indisponibilidad del navegador.
-- **Objetivo:** disponer de una base estática ejecutable y mantenible.
-- **Alcance:** inicializar el stack aprobado con versiones estables compatibles y TypeScript estricto, estructura mínima y comandos documentados.
-- **Aceptación:** frontend arranca y compila, configuración coherente y sin funciones de incrementos posteriores.
-- **Validación:** instalación, comprobación de tipos y build mediante los comandos configurados; documentar resultados.
+- **Estado:** completado y aprobado por el propietario tras su revisión visual.
+- **Objetivo y alcance:** inicializar el frontend estático y una pantalla provisional.
+- **Dependencias:** PORTFOLIO-000.
+- **Aceptación:** frontend ejecutable y compilable, stack configurado y pantalla provisional responsive.
+- **Validación:** instalación, tipos, lint, build y revisión visual del propietario; la verificación visual mediante el navegador del agente no estuvo disponible.
 
-## PORTFOLIO-002 — Identidad visual y sistema de diseño
+### PORTFOLIO-001A — Corrección de identidad y planificación
 
-- **Estado:** pendiente.
-- **Objetivo:** definir una identidad visual coherente y accesible.
-- **Alcance:** paleta, tipografía, reglas visuales y elementos básicos necesarios, respetando el logo original.
-- **Aceptación:** criterios de diseño documentados y aplicables a distintos tamaños, con contraste revisado.
-- **Validación:** revisión responsive y de contraste; confirmar procedencia y fidelidad del logo.
+- **Estado:** completado; pendiente de revisión del propietario.
+- **Objetivo y alcance:** establecer la identidad personal, actualizar textos provisionales y reorganizar el roadmap por fases.
+- **Dependencias:** PORTFOLIO-001 aprobado.
+- **Aceptación:** Nicolas es el protagonista, Vetrabyte identidad secundaria, pantalla y documentación coherentes, decisiones históricas conservadas y sin nuevas funcionalidades.
+- **Validación:** tipos, lint, build y `git diff --check`.
 
-## PORTFOLIO-003 — Hero cinematográfico
+### PORTFOLIO-002 — Sistema de diseño y tipografía
 
-- **Estado:** pendiente.
-- **Objetivo:** presentar la marca y Beyond the Interface en una composición de apertura.
-- **Alcance:** Hero editorial, retrato humano autorizado, navegación, identificación Portfolio 2027 e indicador de desplazamiento.
-- **Aceptación:** composición responsive, texto y controles independientes de la imagen, retrato sin despiece y alternativa accesible al movimiento.
-- **Validación:** teclado, movimiento reducido, tamaños desde 320 px, carga y revisión visual.
+- **Estado:** pendiente de autorización.
+- **Objetivo y alcance:** definir fundamentos visuales, tipografía y reglas de interfaz para el portfolio personal.
+- **Dependencias:** PORTFOLIO-001A.
+- **Aceptación:** fundamentos coherentes, responsive y accesibles, documentados y sin imágenes definitivas.
+- **Validación:** revisión visual a distintos tamaños y contraste de combinaciones utilizadas.
 
-## PORTFOLIO-004 — Sobre mí
-
-- **Estado:** pendiente.
-- **Objetivo:** comunicar la trayectoria y filosofía profesional de Nicolas.
-- **Alcance:** sección con contenido profesional confirmado y presentación coherente.
-- **Aceptación:** contenido semántico, legible y responsive sin depender de animación.
-- **Validación:** revisión de contenido, teclado, responsive y movimiento reducido.
-
-## PORTFOLIO-005 — Skills y despiece facial cibernético
+### PORTFOLIO-003 — Estructura completa de la landing
 
 - **Estado:** pendiente.
-- **Objetivo:** presentar habilidades mediante una composición cibernética cinematográfica.
-- **Alcance:** datos de habilidades independientes y capas transparentes 2.5D animadas con CSS y GSAP/ScrollTrigger.
-- **Aceptación:** despiece progresivo y reversible con habilidades legibles y alternativa estática accesible.
-- **Validación:** scroll en ambos sentidos, movimiento reducido, teclado, responsive y rendimiento de la composición.
+- **Objetivo y alcance:** estructurar Hero, Sobre mí, Skills, Proyectos, Labs y Contacto con contenido confirmado o provisional explícito.
+- **Dependencias:** PORTFOLIO-002.
+- **Aceptación:** secciones semánticas en el orden previsto, identidad personal clara y recursos provisionales ligeros.
+- **Validación:** revisión de estructura, contenido, responsive y disponibilidad sin animación.
 
-## PORTFOLIO-006 — Vetrabyte y proyectos
-
-- **Estado:** pendiente.
-- **Objetivo:** mostrar proyectos a través de la identidad Vetrabyte.
-- **Alcance:** despiece progresivo del monograma original y datos independientes de proyectos con tecnologías, capturas y enlaces disponibles.
-- **Aceptación:** identidad original respetada, proyectos accesibles y animación reversible con alternativa estática.
-- **Validación:** fidelidad del recurso, scroll, teclado, movimiento reducido, enlaces y responsive.
-
-## PORTFOLIO-007 — Vetrabyte Labs
+### PORTFOLIO-004 — Navegación y comportamiento responsive
 
 - **Estado:** pendiente.
-- **Objetivo:** presentar iniciativas y experimentos tecnológicos.
-- **Alcance:** sección para investigaciones, prototipos, ideas y desarrollos futuros confirmados.
-- **Aceptación:** contenido claro, accesible y coherente con la identidad.
-- **Validación:** revisión de contenido, enlaces disponibles, teclado y responsive.
+- **Objetivo y alcance:** conectar las secciones mediante navegación y adaptar la experiencia a distintos tamaños.
+- **Dependencias:** PORTFOLIO-003.
+- **Aceptación:** navegación funcional con teclado, foco visible y adaptación desde 320 px sin desbordamiento horizontal.
+- **Validación:** teclado y tamaños móviles, tablet y escritorio.
 
-## PORTFOLIO-008 — Contacto, rendimiento, accesibilidad y SEO
-
-- **Estado:** pendiente.
-- **Objetivo:** habilitar canales profesionales y revisar la calidad integral.
-- **Alcance:** contacto y enlaces confirmados; optimización y evaluación de rendimiento, accesibilidad y metadatos.
-- **Aceptación:** canales verificables, problemas detectados resueltos o registrados y resultados medidos frente a los objetivos documentados.
-- **Validación:** pruebas manuales y automáticas de accesibilidad, teclado y movimiento reducido; medición de LCP, estabilidad visual y fluidez; revisión SEO, enlaces y responsive.
-
-## PORTFOLIO-009 — Despliegue en producción
+### PORTFOLIO-005 — Infraestructura de animaciones GSAP
 
 - **Estado:** pendiente.
-- **Objetivo:** publicar el build estático en el entorno acordado.
-- **Alcance:** preparación y configuración de Nginx y procedimiento de despliegue, con los datos de dominio y entorno confirmados.
-- **Aceptación:** sitio servido correctamente y procedimiento documentado; publicación sujeta a autorización correspondiente.
-- **Validación:** build de producción, comprobación de rutas, recursos, HTTPS y metadatos en el entorno desplegado.
+- **Objetivo y alcance:** preparar mecanismos necesarios de animación y scroll sin recursos definitivos ni arquitectura prematura.
+- **Dependencias:** PORTFOLIO-003 y PORTFOLIO-004.
+- **Aceptación:** animaciones reversibles, limpieza del ciclo de vida y alternativa de movimiento reducido; contenido accesible sin efectos.
+- **Validación:** scroll en ambos sentidos, desmontaje, movimiento reducido y teclado.
+
+### PORTFOLIO-006 — Componentes de contenido y proyectos
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** crear componentes y datos mantenibles para contenido y proyectos personales y del ecosistema Vetrabyte.
+- **Dependencias:** PORTFOLIO-003, PORTFOLIO-004 y PORTFOLIO-005.
+- **Aceptación:** contenido separado de presentación, datos confirmados o marcados como provisionales, secciones legibles sin imágenes definitivas.
+- **Validación:** tipos, build, revisión de contenido, teclado y responsive.
+
+## Fase II — Producción visual
+
+### PORTFOLIO-007 — Retrato y hero cinematográfico
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** producir e integrar un retrato humano autorizado y el Hero cinematográfico centrado en Nicolas.
+- **Dependencias:** fase I completada y recursos o autorizaciones necesarios.
+- **Aceptación:** retrato humano sin despiece, identidad personal prioritaria, textos independientes y alternativa accesible.
+- **Validación:** revisión de identidad y derechos, responsive, carga y movimiento reducido.
+
+### PORTFOLIO-008 — Retrato cibernético y despiece facial
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** producir capas independientes y componer el despiece facial cibernético exclusivamente en Skills.
+- **Dependencias:** fase I completada y retrato y capas autorizados.
+- **Aceptación:** composición 2.5D progresiva y reversible, habilidades legibles y alternativa estática.
+- **Validación:** scroll, movimiento reducido, responsive, carga y rendimiento de la composición.
+
+### PORTFOLIO-009 — Despiece del logo Vetrabyte
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** producir la composición del monograma original para revelar proyectos.
+- **Dependencias:** fase I completada y logo original autorizado.
+- **Aceptación:** despiece reversible en Proyectos, geometría, proporciones y tipografía del logo respetadas, contenido accesible sin animación.
+- **Validación:** fidelidad al original, scroll, movimiento reducido y responsive.
+
+### PORTFOLIO-010 — Recursos gráficos de proyectos y Labs
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** preparar e integrar capturas y recursos autorizados para proyectos y Labs.
+- **Dependencias:** fase I completada y contenido y recursos autorizados.
+- **Aceptación:** recursos pertinentes, optimizados y separados de textos y controles, con alternativas adecuadas.
+- **Validación:** derechos y procedencia, calidad, peso, carga y responsive.
+
+## Fase III — Integración y lanzamiento
+
+### PORTFOLIO-011 — Integración visual y ajuste cinematográfico
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** integrar y ajustar el ritmo visual y las transiciones del conjunto.
+- **Dependencias:** PORTFOLIO-007 a PORTFOLIO-010.
+- **Aceptación:** experiencia coherente, identidad personal clara y contenido utilizable con movimiento reducido.
+- **Validación:** revisión de continuidad, responsive, scroll y alternativas estáticas.
+
+### PORTFOLIO-012 — Rendimiento, accesibilidad y SEO
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** optimizar y evaluar la experiencia y sus metadatos.
+- **Dependencias:** PORTFOLIO-011 y contenido y dominio confirmados cuando correspondan.
+- **Aceptación:** resultados medidos frente a los objetivos, problemas resueltos o registrados y metadatos pertinentes.
+- **Validación:** mediciones de LCP, estabilidad y fluidez; accesibilidad automatizada y manual, teclado, contraste, enlaces y SEO.
+
+### PORTFOLIO-013 — Validación integral
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** comprobar el sitio completo y registrar los resultados antes del lanzamiento.
+- **Dependencias:** PORTFOLIO-012.
+- **Aceptación:** recorridos y criterios revisados, incidencias resueltas o explícitamente registradas.
+- **Validación:** build de producción, pruebas funcionales, responsive, accesibilidad, recursos y enlaces en entornos representativos.
+
+### PORTFOLIO-014 — Despliegue en producción
+
+- **Estado:** pendiente.
+- **Objetivo y alcance:** preparar y publicar el build estático mediante Nginx en el entorno acordado.
+- **Dependencias:** PORTFOLIO-013, entorno y dominio confirmados y autorización de publicación.
+- **Aceptación:** sitio servido correctamente y procedimiento documentado.
+- **Validación:** build de producción y comprobación de rutas, recursos, HTTPS y metadatos en el entorno desplegado.
