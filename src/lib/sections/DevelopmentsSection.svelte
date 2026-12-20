@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
+  import { mountDevelopmentsReveal } from '../animation/developments-reveal';
   import Container from '../components/Container.svelte';
   import ProjectPanel from '../components/ProjectPanel.svelte';
   import ProjectSelector from '../components/ProjectSelector.svelte';
@@ -10,6 +12,12 @@
   const copy = $derived(content[locale].developments);
   const section = navigation[3];
   let project = $state<Project>(projects[0]);
+  let stage: HTMLDivElement;
+  let logo: HTMLImageElement;
+  let heading: HTMLDivElement;
+  let gallery: HTMLDivElement;
+
+  onMount(() => mountDevelopmentsReveal(stage, logo, heading, gallery));
 </script>
 
 <section
@@ -19,40 +27,62 @@
   aria-labelledby="developments-title"
 >
   <Container>
-    <header class="editorial">
-      <div>
-        <p class="technical-label accent-text">04 / {section.label}</p>
-        <h2 id="developments-title" class="type-display" lang="en">
-          From Ideas to Reality
-        </h2>
-        <p class="type-lead muted">{copy.description}</p>
-      </div>
-      <div class="brand-lockup">
-        <img
-          src={`${import.meta.env.BASE_URL}assets/brand/logos/vetrabyte.webp`}
-          width="2172"
-          height="724"
-          alt="Vetrabyte — Software Development"
-          loading="lazy"
-          decoding="async"
+    <div class="stage" bind:this={stage}>
+      <header class="editorial">
+        <div class="editorial-copy" bind:this={heading}>
+          <p class="technical-label accent-text">04 / {section.label}</p>
+          <h2 id="developments-title" class="type-display" lang="en">
+            From Ideas to Reality
+          </h2>
+          <p class="type-lead muted">{copy.description}</p>
+        </div>
+        <div class="brand-lockup">
+          <img
+            bind:this={logo}
+            src={`${import.meta.env.BASE_URL}assets/brand/logos/vetrabyte.webp`}
+            width="2172"
+            height="724"
+            alt="Vetrabyte — Software Development"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </header>
+      <div class="gallery" bind:this={gallery}>
+        <ProjectSelector
+          {projects}
+          active={project.id}
+          label={copy.catalog}
+          select={(selected) => (project = selected)}
         />
+        <ProjectPanel {project} {locale} />
       </div>
-    </header>
-    <ProjectSelector
-      {projects}
-      active={project.id}
-      label={copy.catalog}
-      select={(selected) => (project = selected)}
-    />
-    <ProjectPanel {project} {locale} />
+    </div>
   </Container>
 </section>
 
 <style>
   .ecosystem {
+    overflow-anchor: none;
     background:
       radial-gradient(ellipse at 86% 0%, #005bff1a, transparent 52%),
       var(--color-surface);
+  }
+
+  .stage {
+    isolation: isolate;
+  }
+
+  .editorial-copy {
+    opacity: var(--development-heading-opacity, 1);
+  }
+
+  .gallery {
+    opacity: var(--development-gallery-opacity, 1);
+  }
+
+  .gallery:focus-within {
+    opacity: 1;
   }
 
   .editorial {
@@ -68,6 +98,9 @@
   }
 
   .brand-lockup {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
     width: min(100%, 28rem);
     justify-self: end;
     align-self: start;

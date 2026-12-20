@@ -127,6 +127,13 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Validación:** tipos, lint, build y `git diff --check`. Chromium verificó el ancla, las siete selecciones y la estabilidad del panel a 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. También se probaron hover, clic, toque, teclado, movimiento reducido y la variante en inglés del componente.
 - **Peso:** build estático de 5.569.123 bytes. El WebP de Vetrabyte aporta 811.830 bytes.
 
+### PORTFOLIO-006B — Brand Transition
+
+- **Estado:** implementado, pendiente de revisión visual.
+- **Alcance:** transición reversible del logo original de Vetrabyte desde el centro de la escena hasta su posición natural. El encabezado, el selector y el panel se revelan en la misma timeline. La selección de productos es independiente de la animación.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. En Chromium se comprobaron el centrado, la escala, el destino, la reversión y la selección a 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080. También se verificaron las anclas de Skills, Developments y Lab, el redimensionamiento, el movimiento reducido y la variante inglesa. Se capturaron cinco puntos de progreso a 1440 × 900.
+- **Peso medido:** build de 5.571.302 bytes, 2.179 bytes más que 006A. JavaScript aumenta 1.882 bytes y CSS, 297 bytes. GSAP, ScrollTrigger y el logo se reutilizan.
+
 ## Fase II — Producción visual
 
 ### PORTFOLIO-007 — Retrato y hero cinematográfico
@@ -147,7 +154,7 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-009 — Transición de marca Vetrabyte
 
-- **Estado:** pendiente. PORTFOLIO-006A cambió la dirección artística del despiece a una transición de marca.
+- **Estado:** la transición de marca se implementó en PORTFOLIO-006B y queda pendiente de revisión visual.
 - **Objetivo y alcance:** preparar una transición de desplazamiento y escala desde el contenedor del logo original, preservando sus proporciones y la legibilidad del catálogo.
 
 ### PORTFOLIO-010 — Recursos gráficos de proyectos y Labs
