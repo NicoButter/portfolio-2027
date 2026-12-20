@@ -1,6 +1,6 @@
 # Sistema de diseño
 
-PORTFOLIO-002 presenta una muestra provisional, no el hero ni las secciones definitivas. Los valores viven en `src/styles/app.css`: las variables CSS son la fuente única y `@theme inline` expone roles equivalentes a Tailwind 4 sin duplicar valores.
+PORTFOLIO-002 presentó una muestra provisional, sustituida en PORTFOLIO-003 por la estructura de la landing. Los valores viven en `src/styles/app.css`: las variables CSS son la fuente única y `@theme inline` expone roles equivalentes a Tailwind 4 sin duplicar valores.
 
 ## Color y roles
 
@@ -31,6 +31,6 @@ La escala usa `clamp()` para monumental, display, H1, H2, H3, destacado, cuerpo,
 - `Button`: botón nativo con variantes primaria, secundaria y textual; soporta atributos nativos y disabled.
 - `TextLink`: ancla nativa con destino obligatorio y atributos nativos.
 
-Hover, foco visible y active usan colores y transiciones CSS; disabled tiene presentación propia. Las transiciones se reducen con `prefers-reduced-motion`. La muestra permite probar botones, enlace local y estados de teclado. Las decisiones de interacción futuras deberán respetar semántica y contraste.
+Hover, foco visible y active usan colores y transiciones CSS; disabled tiene presentación propia. Las transiciones se reducen con `prefers-reduced-motion`. Los componentes siguen disponibles para incrementos posteriores; en PORTFOLIO-003 se reutiliza el enlace local. Las decisiones de interacción futuras deberán respetar semántica y contraste.
 
 La cuadrícula y composición cambian a una columna en móviles estrechos; se contemplan 320 px como mínimo. La comprobación visual real, teclado y consola en navegador quedan pendientes cuando el entorno no disponga de navegador. Las comprobaciones automáticas no sustituyen esa revisión.

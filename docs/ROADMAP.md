@@ -30,15 +30,15 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 
 ### PORTFOLIO-002 — Sistema de diseño y tipografía
 
-- **Estado:** implementación y validaciones automáticas completadas; revisión visual en navegador pendiente por indisponibilidad del navegador.
+- **Estado:** dirección visual aprobada por el propietario mediante capturas de escritorio; verificaciones responsive, teclado, consola y movimiento reducido pendientes.
 - **Objetivo y alcance:** definir fundamentos visuales, tipografía, componentes y muestra provisional; documentar la arquitectura de información y preparar datos tipados en `es-AR` y `en`, sin implementar navegación ni selector.
 - **Dependencias:** PORTFOLIO-001A.
-- **Aceptación:** fundamentos documentados y sin imágenes definitivas; datos de navegación e idiomas preparados, sin secciones ni navegación implementadas. La revisión visual y de accesibilidad en navegador queda pendiente.
+- **Aceptación:** fundamentos documentados y sin imágenes definitivas; datos de navegación e idiomas preparados, sin secciones ni navegación implementadas. La revisión responsive y de accesibilidad en navegador queda pendiente.
 - **Validación:** revisión visual a distintos tamaños y contraste de combinaciones utilizadas.
 
 ### PORTFOLIO-003 — Estructura completa de la landing
 
-- **Estado:** pendiente.
+- **Estado:** implementación y validaciones automáticas completadas; revisión en navegador pendiente por indisponibilidad del navegador.
 - **Objetivo y alcance:** estructurar Home, About Me, Skills, Developments, Lab y Contact con contenido confirmado o provisional explícito.
 - **Dependencias:** PORTFOLIO-002.
 - **Aceptación:** secciones semánticas en el orden previsto, identidad personal clara y recursos provisionales ligeros.

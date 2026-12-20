@@ -1,133 +1,158 @@
 export type Locale = 'es-AR' | 'en';
 export const defaultLocale: Locale = 'es-AR';
 
-interface ShowcaseContent {
-  eyebrow: string;
-  foundationsLabel: string;
-  typographyLabel: string;
-  colorLabel: string;
-  interactionLabel: string;
-  intro: string;
-  explore: string;
-  index: string;
-  foundation: string;
-  foundationDescription: string;
-  typography: string;
-  typographyDescription: string;
-  typeSamples: readonly string[];
-  colors: string;
-  colorsDescription: string;
-  surfaces: string;
-  surfacesDescription: string;
-  surfaceLabels: readonly string[];
-  interactions: string;
-  interactionsDescription: string;
-  primary: string;
-  secondary: string;
-  textButton: string;
-  disabled: string;
-  counter: string;
-  reset: string;
-  endnote: string;
+interface LandingContent {
+  metaDescription: string;
+  home: {
+    role: string;
+    introduction: string;
+    explore: string;
+    portrait: string;
+  };
+  about: {
+    description: string;
+    introduction: string;
+    journey: string;
+    philosophy: string;
+    portrait: string;
+  };
+  skills: { description: string; visual: string; areas: readonly string[] };
+  developments: {
+    description: string;
+    brand: string;
+    logo: string;
+    featured: string;
+    catalog: string;
+    pending: string;
+  };
+  lab: { description: string; areas: readonly string[] };
+  contact: { description: string; invitation: string; pending: string };
 }
 
-export const content: Record<Locale, ShowcaseContent> = {
+export const content: Record<Locale, LandingContent> = {
   'es-AR': {
-    eyebrow: 'Sistema de diseño / 001',
-    foundationsLabel: 'Fundamentos de diseño',
-    typographyLabel: '02 / TIPOGRAFÍA',
-    colorLabel: '03 / COLOR Y ESPACIO',
-    interactionLabel: '04 / INTERACCIÓN',
-    intro:
-      'Una exploración de tipografía, color y composición para el portfolio personal de Nicolas.',
-    explore: 'Explorar fundamentos',
-    index: 'Muestra de infraestructura',
-    foundation: 'Una base para lo que viene.',
-    foundationDescription:
-      'Una identidad editorial, construida con intención. Esta muestra es un espacio de prueba, no el hero definitivo.',
-    typography: 'La forma de las palabras.',
-    typographyDescription:
-      'Una escala fluida que se adapta al espacio, desde una voz monumental hasta el detalle técnico.',
-    typeSamples: [
-      'Más allá.',
-      'Ideas en movimiento.',
-      'Diseñar con intención.',
-      'Forma y función.',
-      'Una mirada cercana.',
-      'El detalle también cuenta.',
-      'Una base clara para construir experiencias digitales.',
-      'Un texto secundario para acompañar cada idea.',
-      'SISTEMA / ETIQUETA TÉCNICA',
-    ],
-    colors: 'Luz sobre la oscuridad.',
-    colorsDescription:
-      'Una paleta de superficies profundas, acentos eléctricos y neutros de precisión.',
-    surfaces: 'Espacio para respirar.',
-    surfacesDescription:
-      'Las superficies y el espacio establecen el ritmo sin competir con el contenido.',
-    surfaceLabels: [
-      'Obsidian / Fondo',
-      'Midnight / Superficie',
-      'Deep Navy / Superficie elevada',
-    ],
-    interactions: 'Cada detalle responde.',
-    interactionsDescription:
-      'Controles nativos con estados visibles para explorar con puntero o teclado.',
-    primary: 'Sumar interacción',
-    secondary: 'Reiniciar',
-    textButton: 'Volver a tipografía',
-    disabled: 'No disponible',
-    counter: 'Interacciones',
-    reset: 'La cuenta volvió a cero.',
-    endnote: 'Portfolio 2027 / Fundamentos en evolución',
+    metaDescription:
+      'Portfolio personal de Nicolas, dedicado al desarrollo de software, proyectos e ideas.',
+    home: {
+      role: 'Desarrollo de software',
+      introduction:
+        'Ideas, tecnología y experiencias que van más allá de la interfaz.',
+      explore: 'Conocer más',
+      portrait: 'Espacio reservado para el retrato editorial',
+    },
+    about: {
+      description:
+        'La persona detrás de las ideas, el código y las decisiones.',
+      introduction: 'Presentación personal pendiente de contenido definitivo.',
+      journey:
+        'Trayectoria y relación con la informática: contenido por confirmar.',
+      philosophy: 'Filosofía de desarrollo: contenido por confirmar.',
+      portrait: 'Espacio reservado para un retrato',
+    },
+    skills: {
+      description:
+        'Un espacio para explorar conocimientos, herramientas y capacidades.',
+      visual: 'Espacio reservado para el retrato cibernético',
+      areas: [
+        'Frontend',
+        'Backend',
+        'Arquitectura de software',
+        'Linux e infraestructura',
+        'Bases de datos',
+        'Diseño e inteligencia artificial',
+      ],
+    },
+    developments: {
+      description: 'Ideas que toman forma a través del desarrollo de software.',
+      brand: 'Vetrabyte es la marca de desarrollo de software de Nicolas.',
+      logo: 'Espacio reservado para el logo original de Vetrabyte',
+      featured: 'Proyectos destacados',
+      catalog: 'Catálogo de desarrollos',
+      pending: 'Detalles de los proyectos pendientes de confirmación.',
+    },
+    lab: {
+      description:
+        'Un espacio abierto a preguntas, pruebas y nuevas posibilidades.',
+      areas: [
+        'Investigación',
+        'Experimentación',
+        'Prototipos',
+        'Software libre',
+        'Documentación técnica',
+        'Divulgación tecnológica',
+      ],
+    },
+    contact: {
+      description: 'Las mejores ideas empiezan con una conversación.',
+      invitation: 'Construyamos algo juntos.',
+      pending: 'Canales de contacto pendientes de confirmación.',
+    },
   },
   en: {
-    eyebrow: 'Design system / 001',
-    foundationsLabel: 'Design foundations',
-    typographyLabel: '02 / TYPOGRAPHY',
-    colorLabel: '03 / COLOR & SPACE',
-    interactionLabel: '04 / INTERACTION',
-    intro:
-      'An exploration of typography, color and composition for Nicolas’s personal portfolio.',
-    explore: 'Explore foundations',
-    index: 'Infrastructure showcase',
-    foundation: 'A foundation for what comes next.',
-    foundationDescription:
-      'An editorial identity, built with intent. This showcase is a testing space, not the final hero.',
-    typography: 'The shape of words.',
-    typographyDescription:
-      'A fluid scale that adapts to its space, from a monumental voice to technical detail.',
-    typeSamples: [
-      'Beyond.',
-      'Ideas in motion.',
-      'Design with intent.',
-      'Form and function.',
-      'A closer look.',
-      'Details matter too.',
-      'A clear foundation for building digital experiences.',
-      'Secondary text to accompany each idea.',
-      'SYSTEM / TECHNICAL LABEL',
-    ],
-    colors: 'Light on darkness.',
-    colorsDescription:
-      'A palette of deep surfaces, electric accents and precise neutrals.',
-    surfaces: 'Room to breathe.',
-    surfacesDescription:
-      'Surfaces and space set the rhythm without competing with content.',
-    surfaceLabels: [
-      'Obsidian / Background',
-      'Midnight / Surface',
-      'Deep Navy / Raised surface',
-    ],
-    interactions: 'Every detail responds.',
-    interactionsDescription:
-      'Native controls with visible states to explore with pointer or keyboard.',
-    primary: 'Add interaction',
-    secondary: 'Reset',
-    textButton: 'Return to typography',
-    disabled: 'Unavailable',
-    counter: 'Interactions',
-    reset: 'The count returned to zero.',
-    endnote: 'Portfolio 2027 / Foundations in progress',
+    metaDescription:
+      'Nicolas’s personal portfolio, dedicated to software development, projects and ideas.',
+    home: {
+      role: 'Software development',
+      introduction:
+        'Ideas, technology and experiences that go beyond the interface.',
+      explore: 'Discover more',
+      portrait: 'Space reserved for the editorial portrait',
+    },
+    about: {
+      description: 'The person behind the ideas, code and decisions.',
+      introduction: 'Personal introduction awaiting final content.',
+      journey:
+        'Background and relationship with computing: content to be confirmed.',
+      philosophy: 'Development philosophy: content to be confirmed.',
+      portrait: 'Space reserved for a portrait',
+    },
+    skills: {
+      description: 'A space to explore knowledge, tools and capabilities.',
+      visual: 'Space reserved for the cybernetic portrait',
+      areas: [
+        'Frontend',
+        'Backend',
+        'Software architecture',
+        'Linux and infrastructure',
+        'Databases',
+        'Design and artificial intelligence',
+      ],
+    },
+    developments: {
+      description: 'Ideas taking shape through software development.',
+      brand: 'Vetrabyte is Nicolas’s software development brand.',
+      logo: 'Space reserved for the original Vetrabyte logo',
+      featured: 'Featured projects',
+      catalog: 'Development catalog',
+      pending: 'Project details awaiting confirmation.',
+    },
+    lab: {
+      description:
+        'An open space for questions, experiments and new possibilities.',
+      areas: [
+        'Research',
+        'Experimentation',
+        'Prototypes',
+        'Open-source software',
+        'Technical documentation',
+        'Technology communication',
+      ],
+    },
+    contact: {
+      description: 'The best ideas begin with a conversation.',
+      invitation: 'Let’s build something together.',
+      pending: 'Contact channels awaiting confirmation.',
+    },
   },
 };
+
+export const projectNames = [
+  'Rúnica',
+  'Caelis',
+  'Sonar',
+  'Kinetra',
+  'Redux',
+  'BeaconChat',
+  'ViajeSeguro',
+] as const;
+export const contactChannels = ['GitHub', 'LinkedIn', 'Email'] as const;
