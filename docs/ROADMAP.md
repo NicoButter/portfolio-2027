@@ -159,6 +159,14 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** composición 2.5D progresiva y reversible, habilidades legibles y alternativa estática.
 - **Validación:** scroll, movimiento reducido, responsive, carga y rendimiento de la composición.
 
+### PORTFOLIO-008A — The Final Connection
+
+- **Estado:** implementado, pendiente de revisión visual.
+- **Alcance:** cierre editorial bilingüe, revelación única sin pinning, luz azul sensible al puntero y footer con regreso al inicio. Los cinco canales están preparados en datos tipados. Solo se renderizan destinos configurados.
+- **Pendiente:** confirmar correo, perfiles de GitHub y LinkedIn, sitio de Vetrabyte y archivo del CV. Hasta contar con un correo confirmado, la llamada principal aparece como texto.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. Chromium verificó 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080, además del árbol accesible, la navegación por teclado, el regreso a Home, el movimiento reducido y el contenido en inglés. El 404 preexistente del favicon quedó como único error de consola observado.
+- **Peso:** 8.536.121 bytes en archivos de producción, sin recursos gráficos agregados.
+
 ### PORTFOLIO-009 — Transición de marca Vetrabyte
 
 - **Estado:** la transición de marca se implementó en PORTFOLIO-006B y queda pendiente de revisión visual.

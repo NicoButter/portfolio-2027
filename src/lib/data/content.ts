@@ -1,3 +1,5 @@
+import type { ContactChannel } from './contact';
+
 export type Locale = 'es-AR' | 'en';
 export const defaultLocale: Locale = 'es-AR';
 
@@ -54,7 +56,13 @@ interface LandingContent {
     status: string;
     technologies: string;
   };
-  contact: { description: string; invitation: string; pending: string };
+  contact: {
+    title: readonly [string, string];
+    description: string;
+    invitation: string;
+    channels: Record<ContactChannel, string>;
+    home: string;
+  };
 }
 
 export const content: Record<Locale, LandingContent> = {
@@ -123,9 +131,17 @@ export const content: Record<Locale, LandingContent> = {
       technologies: 'Tecnologías',
     },
     contact: {
-      description: 'Las mejores ideas empiezan con una conversación.',
-      invitation: 'Construyamos algo juntos.',
-      pending: 'Canales de contacto pendientes de confirmación.',
+      title: ['CONSTRUYAMOS', 'EL FUTURO.'],
+      description: 'Las grandes ideas comienzan con una conversación.',
+      invitation: 'Hablemos de tu próximo proyecto.',
+      channels: {
+        email: 'Correo electrónico',
+        github: 'GitHub',
+        linkedin: 'LinkedIn',
+        vetrabyte: 'Vetrabyte',
+        cv: 'Descargar CV',
+      },
+      home: 'Volver al inicio',
     },
   },
   en: {
@@ -192,11 +208,17 @@ export const content: Record<Locale, LandingContent> = {
       technologies: 'Technologies',
     },
     contact: {
-      description: 'The best ideas begin with a conversation.',
-      invitation: 'Let’s build something together.',
-      pending: 'Contact channels awaiting confirmation.',
+      title: ["LET'S BUILD", 'THE FUTURE.'],
+      description: 'Great things begin with a conversation.',
+      invitation: "Let's talk about your next project.",
+      channels: {
+        email: 'Email',
+        github: 'GitHub',
+        linkedin: 'LinkedIn',
+        vetrabyte: 'Vetrabyte',
+        cv: 'Download CV',
+      },
+      home: 'Back to top',
     },
   },
 };
-
-export const contactChannels = ['GitHub', 'LinkedIn', 'Email'] as const;
