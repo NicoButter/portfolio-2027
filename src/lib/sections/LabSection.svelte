@@ -1,28 +1,44 @@
 <script lang="ts">
   import Container from '../components/Container.svelte';
-  import SectionHeading from '../components/SectionHeading.svelte';
-  import { content, defaultLocale } from '../data/content';
+  import LabScene from '../components/LabScene.svelte';
+  import { defaultLocale, type Locale } from '../data/content';
+  import { labContent } from '../data/lab';
   import { navigation } from '../data/navigation';
-  const copy = content[defaultLocale].lab;
-  const section = navigation[4];
+
+  let { locale = defaultLocale }: { locale?: Locale } = $props();
+  const copy = $derived(labContent[locale]);
 </script>
 
-<section id={section.id} class="section" aria-labelledby="lab-title">
+<section
+  id={navigation[4].id}
+  lang={locale}
+  class="section lab"
+  aria-labelledby="lab-title"
+>
   <Container>
-    <SectionHeading
-      id="lab-title"
-      identifier={`05 / ${section.label}`}
-      title={section.subtitle}
-      description={copy.description}
-    />
-    <ul class="lab-list section-content">
-      {#each copy.areas as area, i (area)}<li>
-          <span class="technical-label accent-text">0{i + 1} /</span><span
-            class="type-h3"
-          >
-            {area}
-          </span>
-        </li>{/each}
-    </ul>
+    <header>
+      <h2 id="lab-title" class="type-display" lang="en">
+        LAB — WHERE IDEAS BEGIN
+      </h2>
+      <p class="type-lead muted">{copy.description}</p>
+      <p class="technical-label accent-text">{copy.instruction}</p>
+    </header>
   </Container>
+  <LabScene {locale} />
 </section>
+
+<style>
+  .lab {
+    background: var(--color-background);
+  }
+
+  header {
+    display: grid;
+    gap: 0.9rem;
+    padding-bottom: clamp(1rem, 3vw, 2.5rem);
+  }
+
+  h2 {
+    overflow-wrap: anywhere;
+  }
+</style>

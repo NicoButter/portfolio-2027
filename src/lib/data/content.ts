@@ -54,7 +54,6 @@ interface LandingContent {
     status: string;
     technologies: string;
   };
-  lab: { description: string; areas: readonly string[] };
   contact: { description: string; invitation: string; pending: string };
 }
 
@@ -122,18 +121,6 @@ export const content: Record<Locale, LandingContent> = {
       category: 'Categoría',
       status: 'Estado del proyecto',
       technologies: 'Tecnologías',
-    },
-    lab: {
-      description:
-        'Un espacio abierto a preguntas, pruebas y nuevas posibilidades.',
-      areas: [
-        'Investigación',
-        'Experimentación',
-        'Prototipos',
-        'Software libre',
-        'Documentación técnica',
-        'Divulgación tecnológica',
-      ],
     },
     contact: {
       description: 'Las mejores ideas empiezan con una conversación.',
@@ -203,18 +190,6 @@ export const content: Record<Locale, LandingContent> = {
       category: 'Category',
       status: 'Project status',
       technologies: 'Technologies',
-    },
-    lab: {
-      description:
-        'An open space for questions, experiments and new possibilities.',
-      areas: [
-        'Research',
-        'Experimentation',
-        'Prototypes',
-        'Open-source software',
-        'Technical documentation',
-        'Technology communication',
-      ],
     },
     contact: {
       description: 'The best ideas begin with a conversation.',

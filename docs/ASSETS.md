@@ -80,3 +80,7 @@ Los directorios vacíos quedan documentados para incorporar los recursos confirm
 Las diez tarjetas proporcionadas por el propietario se convirtieron a WebP con calidad 92, sin recorte ni cambio de dimensiones (1672 × 941 px). Cada una se sirve bajo `public/assets/projects/<proyecto>/presentation.webp` y se carga al seleccionar ese proyecto. Los archivos suman 2.663.802 bytes.
 
 Hay tarjetas para BeaconChat, Caelis, Kinetra, Kinetra Resonance, MisGastos, PetLink, Redux, Rúnica, Sonar y ViajeSeguro.
+
+## Escenario de LAB — PORTFOLIO-007A
+
+`public/assets/lab/lab-setup.webp` procede de `lab-setup-master.png`, proporcionado por el propietario. Se convirtió a WebP con calidad 91, conserva el encuadre de 1672 × 941 px y pesa 278.568 bytes. Los textos, controles y efectos de iluminación son capas independientes.

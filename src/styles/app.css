@@ -305,18 +305,6 @@ body {
   padding-block: var(--space-3);
   border-bottom: var(--border-thin);
 }
-.lab-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 var(--space-5);
-}
-.lab-list li {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  padding-block: var(--space-4);
-  border-bottom: var(--border-thin);
-}
 .contact-content {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
@@ -334,9 +322,6 @@ body {
   .section-heading,
   .about-layout,
   .contact-content {
-    grid-template-columns: 1fr;
-  }
-  .lab-list {
     grid-template-columns: 1fr;
   }
 }

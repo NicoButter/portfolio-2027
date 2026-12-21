@@ -144,6 +144,13 @@ Cada incremento requiere autorización antes de iniciarse. Los criterios indican
 - **Aceptación:** retrato humano sin despiece, identidad personal prioritaria, textos independientes y alternativa accesible.
 - **Validación:** revisión de identidad y derechos, responsive, carga y movimiento reducido.
 
+### PORTFOLIO-007A — The Interactive Lab
+
+- **Estado:** implementado, pendiente de revisión visual.
+- **Alcance:** escritorio interactivo con cuatro paneles introductorios bilingües y dos niveles de iluminación. Zonas porcentuales sobre la imagen, controles de texto sincronizados en móvil y cierre de panel con Escape o botón. El contenido completo de cada categoría queda pendiente.
+- **Validación:** `npm run check`, `npm run lint`, `npm run build` y `git diff --check`. Chromium verificó la alineación a 320 × 568, 390 × 844, 768 × 1024, 1024 × 768, 1440 × 900 y 1920 × 1080.
+- **Peso:** WebP de 278.568 bytes; build de 8.525.631 bytes.
+
 ### PORTFOLIO-008 — Retrato cibernético y despiece facial
 
 - **Estado:** pendiente.
